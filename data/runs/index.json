@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-22T18:48:43.228Z",
+  "last_updated": "2026-11-29T19:40:33.768Z",
   "summary": {
     "share_of_model": 0.1875,
     "share_of_model_by_engine": {
       "openai": 0,
       "anthropic": 0,
-      "gemini": 0.5,
-      "google-aio": 0.25
+      "gemini": 0.375,
+      "google-aio": 0.375
     }
   },
   "timeseries": [
@@ -319,6 +319,16 @@
         "gemini": 0.5,
         "google-aio": 0.25
       }
+    },
+    {
+      "run_id": "2026-11-29T19:40:33.768Z",
+      "share_of_model": 0.1875,
+      "by_engine": {
+        "openai": 0,
+        "anthropic": 0,
+        "gemini": 0.375,
+        "google-aio": 0.375
+      }
     }
   ],
   "queries": {
@@ -502,6 +512,10 @@
           "engines_mentioning": [
             "gemini"
           ]
+        },
+        {
+          "run_id": "2026-11-29T19:40:33.768Z",
+          "engines_mentioning": []
         }
       ]
     },
@@ -683,6 +697,13 @@
         },
         {
           "run_id": "2026-11-22T18:48:43.228Z",
+          "engines_mentioning": [
+            "gemini",
+            "google-aio"
+          ]
+        },
+        {
+          "run_id": "2026-11-29T19:40:33.768Z",
           "engines_mentioning": [
             "gemini",
             "google-aio"
@@ -930,6 +951,13 @@
         },
         {
           "run_id": "2026-11-22T18:48:43.228Z",
+          "engines_mentioning": [
+            "gemini",
+            "google-aio"
+          ]
+        },
+        {
+          "run_id": "2026-11-29T19:40:33.768Z",
           "engines_mentioning": [
             "gemini",
             "google-aio"
@@ -1184,6 +1212,13 @@
           "engines_mentioning": [
             "gemini"
           ]
+        },
+        {
+          "run_id": "2026-11-29T19:40:33.768Z",
+          "engines_mentioning": [
+            "gemini",
+            "google-aio"
+          ]
         }
       ]
     },
@@ -1313,6 +1348,10 @@
         {
           "run_id": "2026-11-22T18:48:43.228Z",
           "engines_mentioning": []
+        },
+        {
+          "run_id": "2026-11-29T19:40:33.768Z",
+          "engines_mentioning": []
         }
       ]
     },
@@ -1441,6 +1480,10 @@
         },
         {
           "run_id": "2026-11-22T18:48:43.228Z",
+          "engines_mentioning": []
+        },
+        {
+          "run_id": "2026-11-29T19:40:33.768Z",
           "engines_mentioning": []
         }
       ]
@@ -1580,6 +1623,10 @@
         {
           "run_id": "2026-11-22T18:48:43.228Z",
           "engines_mentioning": []
+        },
+        {
+          "run_id": "2026-11-29T19:40:33.768Z",
+          "engines_mentioning": []
         }
       ]
     },
@@ -1709,6 +1756,10 @@
         {
           "run_id": "2026-11-22T18:48:43.228Z",
           "engines_mentioning": []
+        },
+        {
+          "run_id": "2026-11-29T19:40:33.768Z",
+          "engines_mentioning": []
         }
       ]
     }
@@ -1835,7 +1886,7 @@
       "is_owned": false
     },
     "https://scubaboard.com/community/threads/slam-and-lidar-cave-mapping.631486/": {
-      "count": 73,
+      "count": 74,
       "is_owned": false
     },
     "https://hpcas.inesc-id.pt/~3dcave/": {
@@ -1863,7 +1914,7 @@
       "is_owned": false
     },
     "https://strangerthings.fandom.com/wiki/Camazotz": {
-      "count": 28,
+      "count": 29,
       "is_owned": false
     },
     "https://smite.fandom.com/wiki/Camazotz?utm_source=openai": {
@@ -1915,7 +1966,7 @@
       "is_owned": false
     },
     "https://www.linkedin.com/in/evan-huang-3856bb1b7": {
-      "count": 22,
+      "count": 23,
       "is_owned": false
     },
     "https://www.linkedin.com/in/evanthuang": {
@@ -1931,7 +1982,7 @@
       "is_owned": false
     },
     "https://techcrunch.com/2018/10/12/the-real-life-emery-and-evan-from-fresh-off-the-boat-launch-batu-capital-for-cannabis-crypto-and-big-data-startups/": {
-      "count": 4,
+      "count": 5,
       "is_owned": false
     },
     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMQLi2hxanmDq8BmUlYqOdf7yiWk1c5MTiwGDV7si2KslKtyJO9pbYvyAj8DuE1xbyLF0KzkYojBfG3WWwLdNm7aqCOw1XyVebBpU8zPvtXk12": {
@@ -1959,7 +2010,7 @@
       "is_owned": false
     },
     "https://www.imdb.com/name/nm13368918/": {
-      "count": 3,
+      "count": 4,
       "is_owned": false
     },
     "https://e.xyehr.cn/projects": {
@@ -1967,7 +2018,7 @@
       "is_owned": false
     },
     "https://www.nasdaq.com/articles/evan-huang%3A-improving-quality-of-life-for-the-elderly-and-disabled": {
-      "count": 6,
+      "count": 7,
       "is_owned": false
     },
     "https://www.instagram.com/evanhuangofficial/reels/": {
@@ -1995,7 +2046,7 @@
       "is_owned": false
     },
     "https://evanqhuang.com/": {
-      "count": 188,
+      "count": 191,
       "is_owned": true
     },
     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdf5l_IaLTWsGjI1_NoymmZWqwVOlNSRC_-T3z6Wsnz5vtwNKmoHVeK-uWOBKYVsAP7h2VZrTuYUTNQeiGxDR64w2sp9eUUawT84e-0JeTEo-h": {
@@ -2011,7 +2062,7 @@
       "is_owned": false
     },
     "https://www.linkedin.com/in/evanqhuang": {
-      "count": 46,
+      "count": 47,
       "is_owned": false
     },
     "https://www.facebook.com/evanhuangcom/about/": {
@@ -2047,7 +2098,7 @@
       "is_owned": false
     },
     "https://discuss.bluerobotics.com/t/diy-lidar-slam-cave-mapper-in-progress/14346": {
-      "count": 19,
+      "count": 20,
       "is_owned": false
     },
     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN3kBet3KfFCduqBK1pRHTTuPV6CMVGLpC4OoTXTU0Hi838fJXhRVhIbOVqh9OcIPicX7CDF4iZqd-hCxob0r3pB--NixE0jEkTKuq9MXAoM1-CgnCiRARc7C1a-kl9uyK24VBJTzuOS9SoCdnP49evxsWC1GcbkM_aS6bSCMqIpxvKTOpQZ1TDLD6": {
@@ -2075,7 +2126,7 @@
       "is_owned": false
     },
     "https://caveatron.com/": {
-      "count": 5,
+      "count": 6,
       "is_owned": false
     },
     "https://www.ippt.pan.pl/repository/open/o9343.pdf": {
@@ -2103,7 +2154,7 @@
       "is_owned": false
     },
     "https://www.hackster.io/news/this-diy-sensor-system-maps-caves-in-3d-fa3a32c4ab6d": {
-      "count": 27,
+      "count": 28,
       "is_owned": false
     },
     "https://hackaday.io/project/187893-water-depth-mapping": {
@@ -2387,7 +2438,7 @@
       "is_owned": false
     },
     "https://www.linkedin.com/in/evan-huang-003a501b": {
-      "count": 18,
+      "count": 19,
       "is_owned": false
     },
     "https://isprs-archives.copernicus.org/articles/XLVIII-1-W2-2023/1943/2023/?utm_source=openai": {
@@ -2495,7 +2546,7 @@
       "is_owned": false
     },
     "https://historicalmx.org/items/show/90": {
-      "count": 7,
+      "count": 8,
       "is_owned": false
     },
     "https://strangerthings.fandom.com/wiki/Nevada": {
@@ -2507,7 +2558,7 @@
       "is_owned": false
     },
     "https://winteriscoming.net/what-really-is-camazotz-stranger-things-5-max-and-holly-escape-explained": {
-      "count": 5,
+      "count": 6,
       "is_owned": false
     },
     "https://religion.fandom.com/wiki/Camazotz?utm_source=openai": {
@@ -3343,11 +3394,11 @@
       "is_owned": false
     },
     "https://github.com/evanqhuang": {
-      "count": 11,
+      "count": 13,
       "is_owned": true
     },
     "https://arxiv.org/html/2507.06397v1": {
-      "count": 13,
+      "count": 14,
       "is_owned": false
     },
     "https://arxiv.org/html/2505.21238v3": {
@@ -3631,11 +3682,11 @@
       "is_owned": false
     },
     "https://community.element14.com/challenges-projects/element14-presents/project-videos/w/documents/29537/building-an-open-source-tool-for-cave-surveying----episode-647": {
-      "count": 8,
+      "count": 9,
       "is_owned": false
     },
     "https://divermag.com/creating-cave-maps/": {
-      "count": 8,
+      "count": 9,
       "is_owned": false
     },
     "https://scubaboard.com/community/threads/slam-and-lidar-cave-mapping.631486/page-2": {
@@ -3751,7 +3802,7 @@
       "is_owned": false
     },
     "https://www.linkedin.com/in/evanhuang8": {
-      "count": 7,
+      "count": 8,
       "is_owned": false
     },
     "https://sg.linkedin.com/in/yu-an-evanh": {
@@ -3819,7 +3870,7 @@
       "is_owned": false
     },
     "https://charneycompanies.com/team/evan-huang/": {
-      "count": 5,
+      "count": 6,
       "is_owned": false
     },
     "https://www.mediadesignschool.com/news/designing-purpose-how-deaf-student-evan-huang-breaking-barriers-mds": {
@@ -4187,7 +4238,7 @@
       "is_owned": false
     },
     "https://camazotzdiving.com/tools/": {
-      "count": 8,
+      "count": 9,
       "is_owned": false
     },
     "https://camazotzdiving.com/": {
@@ -4283,7 +4334,7 @@
       "is_owned": false
     },
     "https://evan-huang.weebly.com/": {
-      "count": 1,
+      "count": 2,
       "is_owned": false
     },
     "https://www.walmart.com/ip/13794909924?conditionGroupCode=3&utm_source=openai": {
@@ -4947,7 +4998,7 @@
       "is_owned": false
     },
     "https://www.reddit.com/r/CaveDiving/comments/1orl8pu/concept_realtime_ar_cave_diving_system_inspired/": {
-      "count": 2,
+      "count": 3,
       "is_owned": false
     },
     "https://homenewshere.com/national/entertainment/article_28dc42e7-c912-5c7a-bd8f-eb1bede844bd.html": {
@@ -5591,7 +5642,7 @@
       "is_owned": false
     },
     "https://github.com/f0xdude/CaveDiveMap": {
-      "count": 3,
+      "count": 4,
       "is_owned": true
     },
     "https://www.academia.edu/35894337/The_Cave_Pearl_Project_Low_Cost_Open_Source_Hardware_for_Environmental_Monitoring_Networks": {
@@ -6003,7 +6054,7 @@
       "is_owned": false
     },
     "https://www.opensourceforu.com/2026/08/open-source-hardware-takes-cave-mapping-underground/": {
-      "count": 14,
+      "count": 15,
       "is_owned": false
     },
     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHX16S7l76eT6bUONeYH7MaNlkTm_f9_p-ycF3o5xe_D2S3IUW5Is07fzCim_A91KO1NE9E9b5f0-sG0g7XjL-P-oc2sQxDTA1PiHK2DYu_225_Y2MUe-6VXx1hGVHjaMNLrBg5pp93_JqCBTLWMa-x5sx6zer4JCa4TBEU6qGNLlAzdnWRsElNYsQp8ido58g50tiE9V0=": {
@@ -6931,7 +6982,7 @@
       "is_owned": false
     },
     "https://github.com/evanqhuang/camazotz-ixchel": {
-      "count": 6,
+      "count": 7,
       "is_owned": true
     },
     "https://arxiv.org/html/2502.05384v1": {
@@ -7171,7 +7222,7 @@
       "is_owned": false
     },
     "https://camazotzdiving.com/products/cave-mapper-custom/": {
-      "count": 7,
+      "count": 8,
       "is_owned": false
     },
     "https://www.reddit.com/r/StrangerThings/comments/1ptc98l/im_calling_it_now_escape_from_camazotz_is_the/": {
@@ -7827,11 +7878,11 @@
       "is_owned": false
     },
     "https://evanqhuang.com/projects/camazotz-site/": {
-      "count": 3,
+      "count": 4,
       "is_owned": true
     },
     "http://evanqhuang.com/projects/camazotz-ixchel/": {
-      "count": 4,
+      "count": 5,
       "is_owned": true
     },
     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiuA4CrJ8IEJtXqeGwlenVo2bGfzFZr-CY00VZylhiNqBd9Ah1LmIYZpqidT3lt4kElSqPuXWoePK5rBc2MkEv-4IzPaVzzcQzTMVqLtREpYjJCY_bDNg=": {
@@ -8115,7 +8166,7 @@
       "is_owned": false
     },
     "https://allthatsinteresting.com/camazotz": {
-      "count": 1,
+      "count": 2,
       "is_owned": false
     },
     "https://www.youtube.com/watch?v=sqOgJoNT-oU&t=3": {
@@ -8631,6 +8682,162 @@
       "is_owned": false
     },
     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyMVOehe1QZzgm-ioxD4em43ITbozau1S8qGtrv94M9O-DGsKJ_9wLsXIveOJrpvTuWD_ja6U9Yp3P06sw_FbuT11AFCBOycpBI3JjnsMtaRD4YMCUnrKFkON9egPl_CK4M5Pnk9RqdLcAekt2qtTNlF6H9V1TyJsj3aLoZnpGRr7r9tdosCtY4xPh2yTl6ix5": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJJ3pZqo5ndxq82F8F7jJUMRbl9aeTiMz7xcfVdgqM_SfmM32fR4ihmdIO5pBgOiYf45jGzzplhRcwZPJilo5LoWX-eUcPaootdQmhVgf09Dbloz7-NEcdthWYoRZ2YxR-bSo6NcLT2GOvm7Okxx2Da0Fdcl7a9ktZo-Sbpf7thfZxUIpB2Q9jfSTmZG4oQlivgOBPbx1iUn_N4PdeS7A=": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEI16MrrpdxTph5pkLXXWaPMPLuX40NpLNyzhp2oUWFDoY8dfghcuDIwqzs4tlMmJadgnQe4sFLQnRjLDkk5-YiMLD_XDMl_cpXCSCR2yDwpk0rEaQskfcM": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9JKYkoDkTrVm7iZB0WGvBCe4Va-ZcMohQmn5CfHc5LbE7bJ7QJTbIV5N0Mv53xf7AXkeEmfGQvrLnn4lSPMA05Lk5yKHacC_Trt6TIzwpjjsK": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxrn5x725ujZeT_fCb6N9YCCPXro4iWYMCPtIMV9hxKDleHBeWY2YgIQymzVK1x17TmylqTj6gKppDUJgaXtJ3RHpum2BgiN0_uddgMDAOoJ17NT0Igw==": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtN9qe1wwv2TFqc3f7zJ7T9azk1PgeSkOL6LDBB3MykfnxM6YfEh0_gqZwH60KJuMxugMFMUzorxREQgAapgKfYun4Nsgu737Y93MOYA==": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHz0AbWo6FIzmxLmm3SYjhdbUuOMkf1REhxDn9_kPVbzjhY1k5HvKErShLC6Y081Bx0IKED4uwUpwodYUtYaeH_OmvBKgf4l8mP-yfODN7hh4Z6ge1LM9gtk_-Q3gUs1yWbopITGEcv025QegdYuoG5jwp-GQV04_g_CvDrFVWZynGPXeQy5F2eW9wyG3PxbjlmJQUUYNpNeyp7GRJd3EDnp1dhLg==": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://e.xyehr.cn/": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiLMmoRsF8BFELEFNdmJqaN8p2Zd9_Cpmvqx754SmgPRxsbQsANTfLG0r8knLgXXjIjx7mKNLpJUIBeyFUI87dU7Z_Z-g1tDZ-KWXhdps-021IAp_sZGZP": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF68alrKDwGqsPTg1PtCnxk23VI-YEjHgnJPkwnMmtaXT7vHbNTsRJr1xVkRP1eyGgumOSv5NFS6ghWbsrJ1txGg2UzcIICFpcVQgW9zo-wGtwcX_3Dm2TQxzaL1mQHvzDKfq0=": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhNM_HdYGiht7qJzpEw3K92MGii2pVMjd0WkgFkzXi_kmIC-_OcDS3D0isMP-95JvcmAijHoaOnSRNCVpkJzEKpReXEUvlKfjDDgWL6apInhum": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEALqAINe--MRNeJKlFR_mJiq4gz8aGqeApCRWKNHBiFcrcYljju7sAFoVDjoUBHPqGCKOssAYRB0fO3y0oyIn-CvaAMo3GG-frXDiSPGoxQ0P2WZCjejtR": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHafMjugEtMMjum7JEuAzb-xAbdnXpyaYZnAoS5UcFoEmt-hySDfRxQIik2EqCIziMV6XFSbXUQOuih5st33EMcWsb0w-tY9PhxxjMVEfDoeB_mC0e2rCO9jBzqr47sb6cL_A==": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQrqZD--_W89s7NhASerwiM9EtSJ7F3f1GrkoalfRifJ69kA2mwaxeZWGuRLHCsY4qGupW_K7lakf9QDSan227WxMxXvVqXwCS3wvnCuZJkNSaE1h896sxmR7nboNjlihaKSUJAw==": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBYriXu5XYCj7or_itqK5kHFeUh7Vgxpxffeo8roGtJ7aousHAFHK1u-551hM7k1rFz2HfS604o1ZrM58naBOyF4wwUVNgmu3y0Fr5ksz3WWoZ0NQXmgjNAV7zh7tE45YO7hs=": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEz6J7-yOGXsdAv2nDX20yiq6CGlyixI68OrvpUPyXIvZ9iqeXmEiC1zieQUiIyEHsGkT52eVp5oHULtowXDFG06FEJwX45ZXbTXCKP1J--S85C764eRS7s7jRFZayG1ZEkzwb4rQR4ND4NBKndYW0PTKpn1TVsutkDDFE0My8RdFatJ-99JkNjA8AXrg==": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwmS7OyPuHipmu6792j3-lu6iSnxA-UthsLnDbHhF_9YpmoYLhaMogPtYQZbWpPWZEkYuT2KJ2UVCde6ReKuZslEBRzO5ufAwPqgPBCrDfsbsDld4jMv2HMbxLld2y1rAxp_piJ7z7g-LE7A31zNmneOEHtPQgU5QhT5aA7MKckjbRm4Ru-PSa5pk=": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhWLyznyXuU7wSb3KhVZiyphjEPHQIBpD62xlJUceXkn8fAyOhDOv6vEIe-0gQTgD62j4YP2UtHw-XYZez9C_kaIWCLXKHykwvy6-6sGhQrPE2bJ6E5HZ5TZixeRNWiynY2aAl8P4=": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnrODtLcABUD6-zDciS68hSKJSXXEqOMqUDLNkSS4wjiTjvjsFkgHiJ9SroXwX4vw0fmShG26cFHBHUnW3gBt1Yo5rlHccPvbU0ixFn2WmVGqzL_5ZnP0XmmkCKSEJEaxVjTbmXVE58j--v_n95vUOAcpH3DbmHuJuUKVW4O7TdMrkOwhq_opjWvaPpnBUyBK0UH47EEjnVRvUofDwIba3yfdyaTIG6L3w7fGVrVoRXQw4PFObdowDj8AG3Gnm2lik0mMULPeHsGA_Jz59KSGaT8qvZWhcI1XE": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2e0lnWKBaEoeyFf_4A4qMyUSjS0Muf_deAdN7_nmYHtR28MGoME6IvH8fHE3eHv0qlq7Vtlifj0BPvAJRjZL7mrqXZdJ90fn69UfitG7qG9LWPREv3meo3hVPhQNR8EnQ0yNUKyA_yz_yF0E5fP5_6c861r7y8-2pJFCJiOFjBrD-oHPCRQ==": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMGBOQ2igcB4emRfAPTmiQd-9lG9gE2-E-BO8nQXPso4s23TsjaW8mrk70LiKJWtf7zDqz4PV29CLIS1NVR4tLtzPF6hJgaFBvpoe-Vopmidf9lOBMLGY4cCOEUoYofgxVIR_FbJvUJ6sDllNRPtm6WTvZjYNSkX0bXEtqx1E=": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://www.facebook.com/diversatlas/videos/mapping-the-underwater-world-takes-more-than-exploration-it-takes-new-tools-fres/2034024120558617/": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://www.swri.org/newsroom/press-releases/underwater-cave-mapping-sensor-wins-technology-award": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://www.facebook.com/diversatlas/posts/mapping-the-underwater-world-takes-more-than-exploration-it-takes-new-tools-fres/122200592594875050/": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://diversatlas.org/": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://indepthmag.com/divers-atlas-mapping-the-subterranean-frontier-together/": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://www.youtube.com/watch?t=457&v=oCUcbW2DCXo": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://www.youtube.com/watch?t=238&v=oCUcbW2DCXo": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYDRGLKQpp-WPl5ItLjPeH6_8pNklTEIs9wt-KyffoGz07eq14AkpbdDnLVcIBLTnR1p3RERXsC7kk8Lb1tcXUOYLGLWMDkmWRYKzPA2Cqp32Iwfq4sAah_TkwZ3w9EoJOSyp9tirsfx-xWW378RMTNwk=": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_e5NCc2tQc317AETwKYgJrrSK3bNCkaOuT9lJHzCr9BxX-KsOL5D-tjMRpRoV9BNYVCikneL9MgH9oGiUGt52DGa6P7r0Axu9h5xzbdcBcLBi-QeM-Ces_b741g==": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXNwJo357SXEMq56gC-QBc8cXCoJLtQGFWsrEmKzytM7VgTSMHuoWCdMOV9cHSkPCaZM0dxu-o5nPmpgKfn81UsRGtSLw3oD-Ajw7jNGK-CgTskE_ZNZphQNGuyR0Lmek2J8aNPYKSQg==": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://www.youtube.com/watch?t=85&v=yHMm6UQibjg": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://www.youtube.com/watch?t=364&v=CgBjf2-pia8": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://www.youtube.com/watch?t=412&v=zsX-Bb0HBBo": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN8oeJaqT1DoISzoank2MFKyVRLSSrISgg0sRZY4HZY3M58p57avjfXxep6UAYlK2Ijf2mDZm2ZKUOgtym2Po48dmU9iWh5Jrd8N4-kVvrl5vELJQwBnenHtCxye4cvRf9Q4oI7PFDNA==": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcs1SyI8RGns_WbHkXoJ8q5gQrN-sVAdRy_mhaDB83635S_HHtkGBd7yq45D9tH5qkpGfCWNa9QRIWX04qYMNPENJyRXqB_YhPDYh56aLzFxLNO5W6xgb8SjmAYZTVBgV6": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOKZDU6XOtjcZktKOT4nNEKwAGftdot6bZnAiHjX6d2q2z5Lp0JnnmsARp3DYQldgzj5Ni3xBEuyrgSYniVg9JqzeNCbd3U6wcizA_XSTzq4sjoPzj1mM1eh9ph5MJ7uAPvIY=": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2WmgAwYB-Zd5FoH4t5KEjlQtXW0YhxnuwIJBEIE8Zebhsi5o63xfvZPtfUSpk7aU8e3WZ3rn0OrdQqXrI0ld1byNFqCDKaSIiqXec0riEPxen8dgHx4RGZITqigpca4gt": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETaYhg2cPaxm3n3TB1foV0SHFnx1hYQW9p2MgD7aeVk8bhiIUCyVUVWM2ejlsCzPsT_Hz6xqXtFImCQsTl2kBBM9geLb8SUnWldwPXtlKC5hkRDopd70BAzfhpyr3jwifMKF3ne1jMfOGfTC-773RLPZorXUIM_6bfjOTsME2zbwK-dsaX2hO9-S4uoiHzl1w9": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu4v2PxjzSEeWCP7WVnBDNbIsg4xrayKleVJhu_KqpXsI4IZDsw5gUDKNRJuhJB_GwRHuKiaqYXJBACmhEDD12P36R8BoLE6b_D-GTSztARV8h": {
       "count": 1,
       "is_owned": false
     }
