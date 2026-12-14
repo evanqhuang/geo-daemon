@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T19:38:35.688Z",
+  "last_updated": "2026-12-14T02:52:17.337Z",
   "summary": {
     "share_of_model": 0.09375,
     "share_of_model_by_engine": {
@@ -339,6 +339,16 @@
         "gemini": 0,
         "google-aio": 0.375
       }
+    },
+    {
+      "run_id": "2026-12-14T02:52:17.337Z",
+      "share_of_model": 0.09375,
+      "by_engine": {
+        "openai": 0,
+        "anthropic": 0,
+        "gemini": 0,
+        "google-aio": 0.375
+      }
     }
   ],
   "queries": {
@@ -529,6 +539,10 @@
         },
         {
           "run_id": "2026-12-06T19:38:35.688Z",
+          "engines_mentioning": []
+        },
+        {
+          "run_id": "2026-12-14T02:52:17.337Z",
           "engines_mentioning": []
         }
       ]
@@ -725,6 +739,12 @@
         },
         {
           "run_id": "2026-12-06T19:38:35.688Z",
+          "engines_mentioning": [
+            "google-aio"
+          ]
+        },
+        {
+          "run_id": "2026-12-14T02:52:17.337Z",
           "engines_mentioning": [
             "google-aio"
           ]
@@ -985,6 +1005,12 @@
         },
         {
           "run_id": "2026-12-06T19:38:35.688Z",
+          "engines_mentioning": [
+            "google-aio"
+          ]
+        },
+        {
+          "run_id": "2026-12-14T02:52:17.337Z",
           "engines_mentioning": [
             "google-aio"
           ]
@@ -1251,6 +1277,12 @@
           "engines_mentioning": [
             "google-aio"
           ]
+        },
+        {
+          "run_id": "2026-12-14T02:52:17.337Z",
+          "engines_mentioning": [
+            "google-aio"
+          ]
         }
       ]
     },
@@ -1388,6 +1420,10 @@
         {
           "run_id": "2026-12-06T19:38:35.688Z",
           "engines_mentioning": []
+        },
+        {
+          "run_id": "2026-12-14T02:52:17.337Z",
+          "engines_mentioning": []
         }
       ]
     },
@@ -1524,6 +1560,10 @@
         },
         {
           "run_id": "2026-12-06T19:38:35.688Z",
+          "engines_mentioning": []
+        },
+        {
+          "run_id": "2026-12-14T02:52:17.337Z",
           "engines_mentioning": []
         }
       ]
@@ -1671,6 +1711,10 @@
         {
           "run_id": "2026-12-06T19:38:35.688Z",
           "engines_mentioning": []
+        },
+        {
+          "run_id": "2026-12-14T02:52:17.337Z",
+          "engines_mentioning": []
         }
       ]
     },
@@ -1807,6 +1851,10 @@
         },
         {
           "run_id": "2026-12-06T19:38:35.688Z",
+          "engines_mentioning": []
+        },
+        {
+          "run_id": "2026-12-14T02:52:17.337Z",
           "engines_mentioning": []
         }
       ]
@@ -1962,7 +2010,7 @@
       "is_owned": false
     },
     "https://strangerthings.fandom.com/wiki/Camazotz": {
-      "count": 30,
+      "count": 31,
       "is_owned": false
     },
     "https://smite.fandom.com/wiki/Camazotz?utm_source=openai": {
@@ -1990,7 +2038,7 @@
       "is_owned": false
     },
     "https://ksmvision.com/solution/brickspect-quality-control-of-paving-and-hollow-bricks/": {
-      "count": 81,
+      "count": 82,
       "is_owned": false
     },
     "https://www.evanhuang.dev/": {
@@ -2030,7 +2078,7 @@
       "is_owned": false
     },
     "https://techcrunch.com/2018/10/12/the-real-life-emery-and-evan-from-fresh-off-the-boat-launch-batu-capital-for-cannabis-crypto-and-big-data-startups/": {
-      "count": 5,
+      "count": 6,
       "is_owned": false
     },
     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMQLi2hxanmDq8BmUlYqOdf7yiWk1c5MTiwGDV7si2KslKtyJO9pbYvyAj8DuE1xbyLF0KzkYojBfG3WWwLdNm7aqCOw1XyVebBpU8zPvtXk12": {
@@ -2058,7 +2106,7 @@
       "is_owned": false
     },
     "https://www.imdb.com/name/nm13368918/": {
-      "count": 5,
+      "count": 6,
       "is_owned": false
     },
     "https://e.xyehr.cn/projects": {
@@ -2066,7 +2114,7 @@
       "is_owned": false
     },
     "https://www.nasdaq.com/articles/evan-huang%3A-improving-quality-of-life-for-the-elderly-and-disabled": {
-      "count": 8,
+      "count": 9,
       "is_owned": false
     },
     "https://www.instagram.com/evanhuangofficial/reels/": {
@@ -2094,7 +2142,7 @@
       "is_owned": false
     },
     "https://evanqhuang.com/": {
-      "count": 194,
+      "count": 196,
       "is_owned": true
     },
     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdf5l_IaLTWsGjI1_NoymmZWqwVOlNSRC_-T3z6Wsnz5vtwNKmoHVeK-uWOBKYVsAP7h2VZrTuYUTNQeiGxDR64w2sp9eUUawT84e-0JeTEo-h": {
@@ -2110,7 +2158,7 @@
       "is_owned": false
     },
     "https://www.linkedin.com/in/evanqhuang": {
-      "count": 49,
+      "count": 51,
       "is_owned": false
     },
     "https://www.facebook.com/evanhuangcom/about/": {
@@ -2146,7 +2194,7 @@
       "is_owned": false
     },
     "https://discuss.bluerobotics.com/t/diy-lidar-slam-cave-mapper-in-progress/14346": {
-      "count": 21,
+      "count": 22,
       "is_owned": false
     },
     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN3kBet3KfFCduqBK1pRHTTuPV6CMVGLpC4OoTXTU0Hi838fJXhRVhIbOVqh9OcIPicX7CDF4iZqd-hCxob0r3pB--NixE0jEkTKuq9MXAoM1-CgnCiRARc7C1a-kl9uyK24VBJTzuOS9SoCdnP49evxsWC1GcbkM_aS6bSCMqIpxvKTOpQZ1TDLD6": {
@@ -2270,7 +2318,7 @@
       "is_owned": false
     },
     "https://www.reddit.com/r/netflixindia/comments/1pqfm2h/reason_why_henryvecana_was_scared_of_entering_the/": {
-      "count": 9,
+      "count": 10,
       "is_owned": false
     },
     "https://www.reddit.com/r/StrangerThings/comments/1pqptgx/why_the_nevada_project_rainbow_lore_confirms_the/": {
@@ -2286,7 +2334,7 @@
       "is_owned": false
     },
     "https://en.wikipedia.org/wiki/Camazotz": {
-      "count": 19,
+      "count": 20,
       "is_owned": false
     },
     "https://en.wikipedia.org/wiki/Camazotz?utm_source=openai": {
@@ -2486,7 +2534,7 @@
       "is_owned": false
     },
     "https://www.linkedin.com/in/evan-huang-003a501b": {
-      "count": 20,
+      "count": 21,
       "is_owned": false
     },
     "https://isprs-archives.copernicus.org/articles/XLVIII-1-W2-2023/1943/2023/?utm_source=openai": {
@@ -2542,7 +2590,7 @@
       "is_owned": false
     },
     "https://www.arianesline.com/": {
-      "count": 4,
+      "count": 5,
       "is_owned": false
     },
     "https://indepthmag.com/mapping-the-mines-of-maria-concordia-my-journey-into-3d/": {
@@ -3442,7 +3490,7 @@
       "is_owned": false
     },
     "https://github.com/evanqhuang": {
-      "count": 15,
+      "count": 18,
       "is_owned": true
     },
     "https://arxiv.org/html/2507.06397v1": {
@@ -3606,7 +3654,7 @@
       "is_owned": false
     },
     "https://readingthecaribbean.wordpress.com/2015/02/24/the-story-behind-camazotz/": {
-      "count": 5,
+      "count": 6,
       "is_owned": false
     },
     "https://ffxiclopedia.fandom.com/wiki/Camazotz": {
@@ -3730,11 +3778,11 @@
       "is_owned": false
     },
     "https://community.element14.com/challenges-projects/element14-presents/project-videos/w/documents/29537/building-an-open-source-tool-for-cave-surveying----episode-647": {
-      "count": 10,
+      "count": 11,
       "is_owned": false
     },
     "https://divermag.com/creating-cave-maps/": {
-      "count": 10,
+      "count": 11,
       "is_owned": false
     },
     "https://scubaboard.com/community/threads/slam-and-lidar-cave-mapping.631486/page-2": {
@@ -3830,7 +3878,7 @@
       "is_owned": false
     },
     "https://brickspect.com/": {
-      "count": 16,
+      "count": 17,
       "is_owned": false
     },
     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOZbDTATlcQ86uo14MWhVIULR_tFSMOpBcYyjs1afCf9J6sL1hh3_qOhoVa8ucOynuoXnEdvz5fmI44dT7-6a13UyuZVlwXKluUfDoqj4IK676FQlf": {
@@ -3918,7 +3966,7 @@
       "is_owned": false
     },
     "https://charneycompanies.com/team/evan-huang/": {
-      "count": 6,
+      "count": 7,
       "is_owned": false
     },
     "https://www.mediadesignschool.com/news/designing-purpose-how-deaf-student-evan-huang-breaking-barriers-mds": {
@@ -4286,7 +4334,7 @@
       "is_owned": false
     },
     "https://camazotzdiving.com/tools/": {
-      "count": 10,
+      "count": 11,
       "is_owned": false
     },
     "https://camazotzdiving.com/": {
@@ -4382,7 +4430,7 @@
       "is_owned": false
     },
     "https://evan-huang.weebly.com/": {
-      "count": 2,
+      "count": 4,
       "is_owned": false
     },
     "https://www.walmart.com/ip/13794909924?conditionGroupCode=3&utm_source=openai": {
@@ -4434,7 +4482,7 @@
       "is_owned": false
     },
     "https://freshofftheboat.fandom.com/wiki/Evan_Huang": {
-      "count": 2,
+      "count": 3,
       "is_owned": false
     },
     "https://www.youtube.com/watch?v=aZ7WH7GWfIM": {
@@ -4622,7 +4670,7 @@
       "is_owned": false
     },
     "https://en.wikipedia.org/wiki/Ixchel": {
-      "count": 10,
+      "count": 11,
       "is_owned": false
     },
     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESQjbfZGjnCU13qECh1KHYU74j4V-BmChLKo1IbcuCPLnn2OHk2zJjTClt0aYt5mF2s9Y3nhXFfLX3lDpj6vFL3ecad9vRTJPhWebOyXX7xCsAgEj7eG7JkFPlRgDwM3RwU0YaQvpnyyLmoT30HBem1S9ogxG3GwCjcFsPLSDDF494KuJKO5JYvgA8GaJlC9v8": {
@@ -4794,7 +4842,7 @@
       "is_owned": false
     },
     "https://www.youtube.com/watch?t=156&v=hLb7Yx23VTQ": {
-      "count": 1,
+      "count": 2,
       "is_owned": false
     },
     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeDbQ6HXsi0BKvQADi7bUBedf0cTdwE3KCFPwxQJefJ46s_44Ti-9cnyPpEnk-4OdWGRLTamw5FS3NbaEqNCeZsRZN3g75aXKr_kPD7R2CqiQsSQkgZ9vrzyFE": {
@@ -5046,7 +5094,7 @@
       "is_owned": false
     },
     "https://www.reddit.com/r/CaveDiving/comments/1orl8pu/concept_realtime_ar_cave_diving_system_inspired/": {
-      "count": 3,
+      "count": 4,
       "is_owned": false
     },
     "https://homenewshere.com/national/entertainment/article_28dc42e7-c912-5c7a-bd8f-eb1bede844bd.html": {
@@ -6026,7 +6074,7 @@
       "is_owned": false
     },
     "https://rocketreach.co/evan-huang-email_717722324": {
-      "count": 4,
+      "count": 5,
       "is_owned": false
     },
     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy5v6vMyF6QpSTEZIhGX-th933zxtkbk9Sk9vPmD2HFy8scJPvmgwOppkqNZd9RnG2MOfBgv_d0w_B7rzabXrpKsIfLn2LX_g93j-fhkZ5gdnX9XCYu8yjp0JEt9itvhXzH0-baRR3Oz-CebZiKkcjRthFOdm9HfLy7AM4blc9": {
@@ -7270,7 +7318,7 @@
       "is_owned": false
     },
     "https://camazotzdiving.com/products/cave-mapper-custom/": {
-      "count": 10,
+      "count": 11,
       "is_owned": false
     },
     "https://www.reddit.com/r/StrangerThings/comments/1ptc98l/im_calling_it_now_escape_from_camazotz_is_the/": {
@@ -7314,7 +7362,7 @@
       "is_owned": false
     },
     "https://www.crunchbase.com/person/evan-huang-2": {
-      "count": 1,
+      "count": 2,
       "is_owned": false
     },
     "https://www.healthcareitnews.com/news/deviceless-rpm-could-be-potent-telehealth-expansion": {
@@ -7714,7 +7762,7 @@
       "is_owned": false
     },
     "https://charneybrokerage.com/agent/evan-huang": {
-      "count": 1,
+      "count": 2,
       "is_owned": false
     },
     "https://www.evancreate.com/": {
@@ -8214,7 +8262,7 @@
       "is_owned": false
     },
     "https://allthatsinteresting.com/camazotz": {
-      "count": 2,
+      "count": 3,
       "is_owned": false
     },
     "https://www.youtube.com/watch?v=sqOgJoNT-oU&t=3": {
@@ -8818,7 +8866,7 @@
       "is_owned": false
     },
     "https://www.swri.org/newsroom/press-releases/underwater-cave-mapping-sensor-wins-technology-award": {
-      "count": 1,
+      "count": 2,
       "is_owned": false
     },
     "https://www.facebook.com/diversatlas/posts/mapping-the-underwater-world-takes-more-than-exploration-it-takes-new-tools-fres/122200592594875050/": {
@@ -8834,7 +8882,7 @@
       "is_owned": false
     },
     "https://www.youtube.com/watch?t=457&v=oCUcbW2DCXo": {
-      "count": 2,
+      "count": 3,
       "is_owned": false
     },
     "https://www.youtube.com/watch?t=238&v=oCUcbW2DCXo": {
@@ -8914,7 +8962,7 @@
       "is_owned": false
     },
     "https://vovatia.wordpress.com/tag/ixchel/": {
-      "count": 1,
+      "count": 2,
       "is_owned": false
     },
     "https://www.facebook.com/historyfeels/posts/camazotz-the-maya-batman-in-2014-warner-bros-summoned-30-artists-to-reinterpret/1453905889865752/": {
@@ -8922,10 +8970,38 @@
       "is_owned": false
     },
     "https://www.youtube.com/watch?v=XoJjOJoVL1g": {
-      "count": 1,
+      "count": 2,
       "is_owned": false
     },
     "https://maya-and-the-three.fandom.com/wiki/Camazotz": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://www.linkedin.com/in/evan-huang-10280197": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://www.linkedin.com/in/eh-cs": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://evanqhuang.com/geo/": {
+      "count": 1,
+      "is_owned": true
+    },
+    "https://www.youtube.com/watch?t=476&v=gx1AoM0YKCs": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://www.youtube.com/watch?v=sGpfHk-vEkg": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://mayan.org/gods/ix-chel/": {
+      "count": 1,
+      "is_owned": false
+    },
+    "https://www.youtube.com/watch?t=12&v=qiNLC4yFr0A": {
       "count": 1,
       "is_owned": false
     }
