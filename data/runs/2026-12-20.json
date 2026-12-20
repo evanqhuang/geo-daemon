@@ -1,0 +1,2186 @@
+{
+  "run_id": "2026-12-20T16:29:38.320Z",
+  "queries": [
+    {
+      "query_id": "who-is-evan-huang",
+      "prompt": "Who is Evan Huang, software engineer?",
+      "category": "identity",
+      "results": [
+        {
+          "engine": "openai",
+          "model": "gpt-4o-mini-search-preview",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 989,
+          "error": "404 The model `gpt-4o-mini-search-preview` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+          "raw": null
+        },
+        {
+          "engine": "anthropic",
+          "model": "claude-haiku-4-5-20251001",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 153,
+          "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiDJ4VQwD2cdT71h4fsT9\"}",
+          "raw": null
+        },
+        {
+          "engine": "gemini",
+          "model": "gemini-2.5-flash",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 238,
+          "error": "got status: 429 Too Many Requests. {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]}]}}",
+          "raw": null
+        },
+        {
+          "engine": "google-aio",
+          "model": "google-ai-overview",
+          "response_text": "[Highlight start] There isn't a single public figure known as \"Evan Huang, software engineer\" [Highlight end] —several engineers and tech leaders share that name. The most prominent profiles in search results include:\nCapital One software engineer: Focuses on backend services, developer tools, embedded firmware, and local AI, including Go CLIs and event-driven credit card processing systems (see Evan Huang's portfolio _eQIoa7HuGvqdwbkP9rq5-QM_21 ).\nGoogle software engineer (UC Berkeley grad): Based in the San Francisco Bay Area; holds a BA in Computer Science and Music from UC Berkeley with prior internship and research experience in biotech and security (see Evan Huang's LinkedIn profile _eQIoa7HuGvqdwbkP9rq5-QM_22 ).\nGoogle director of software engineering: Based in San Jose, California, with long-tenured engineering leadership roles at Google and earlier principal engineering experience at PayPal (see Evan Huang's LinkedIn profile _eQIoa7HuGvqdwbkP9rq5-QM_23 ).\nBite Squad senior software engineer: Based in Bellevue, Washington, with past work as a software development engineer at Microsoft and co-founder of (see Evan Huang's LinkedIn profile _eQIoa7HuGvqdwbkP9rq5-QM_25 ).\nOther tech roles: Listings also appear for a Director of Engineering at HubSpot, an Associate Software Engineer at Southwest Airlines, and a UCLA CS/Applied Math student (plus a technical artist/pipeline engineer at Glitch Productions).\nIf you tell me the company, location, or project/open-source tool associated with them, I can narrow down which Evan Huang you're looking for.",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [
+            {
+              "url": "https://www.linkedin.com/in/evan-huang-3856bb1b7",
+              "hostname": "www.linkedin.com",
+              "is_owned": false,
+              "title": "Evan Huang - Software Engineer @ Google | LinkedIn"
+            },
+            {
+              "url": "https://www.linkedin.com/in/evan-huang-003a501b",
+              "hostname": "www.linkedin.com",
+              "is_owned": false,
+              "title": "Evan Huang - Director of Software Engineering at Google"
+            },
+            {
+              "url": "https://theorg.com/org/hubspot/person/evan-huang",
+              "hostname": "theorg.com",
+              "is_owned": false,
+              "title": "Evan Huang - Director of Engineering at Hubspot"
+            },
+            {
+              "url": "https://www.linkedin.com/in/hevanm",
+              "hostname": "www.linkedin.com",
+              "is_owned": false,
+              "title": "Evan Huang - Senior Software Engineer at Bite Squad | LinkedIn"
+            },
+            {
+              "url": "https://evanqhuang.com/",
+              "hostname": "evanqhuang.com",
+              "is_owned": true,
+              "title": "Evan Huang - Software Engineer"
+            },
+            {
+              "url": "https://rocketreach.co/evan-huang-email_717722324",
+              "hostname": "rocketreach.co",
+              "is_owned": false,
+              "title": "Evan Huang Email & Phone Number | Southwest Airlines ..."
+            },
+            {
+              "url": "https://evanhuang.me/about",
+              "hostname": "evanhuang.me",
+              "is_owned": false,
+              "title": "About — Evan Huang"
+            },
+            {
+              "url": "https://evan-huang.weebly.com/",
+              "hostname": "evan-huang.weebly.com",
+              "is_owned": false,
+              "title": "Evan Huang - Technical Artist & Audiovisual Creative"
+            }
+          ],
+          "latency_ms": 7122,
+          "error": null,
+          "raw": {
+            "search_metadata": {
+              "id": "6b2802741389b17ac24c4c89",
+              "status": "Success",
+              "json_endpoint": "https://serpapi.com/searches/njuaR1C7gn7cKlmxs1tSU_rpI3ayCyD4hFjOBG4zL5I/6b2802741389b17ac24c4c89.json",
+              "markdown_endpoint": "https://serpapi.com/searches/njuaR1C7gn7cKlmxs1tSU_rpI3ayCyD4hFjOBG4zL5I/6b2802741389b17ac24c4c89.md",
+              "created_at": "2026-12-20 16:29:40 UTC",
+              "processed_at": "2026-12-20 16:29:40 UTC",
+              "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&sourceid=chrome&yv=3&cs=0&ei=dAIoa_TGDPexruEP58eioAU&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Who+is+Evan+Huang,+software+engineer?&mlro=0a5n3HGyCqUF1SI6hG0MM8t306aFYKNdS7HlQvANVhanduzVPndJnDAwKTqSQW_59sInmi1WbNszXwkP3GD6xD5w3InuTXi1wMNScAxm8-6xGxoG3liHWxU0OJaYGo3BHB58oj6hztXP3GwqDRxXuYI8_dK8tBTkwnJunY6GAftsmQ&mlros=UCIVKOVx02U&mrc=CAA4gANQAWAAaABwAJgBAKABAKgBALABALoBAQHYAQDgAQDoAQA&sca_esv=63e18edc07cc1565&mgtyp=41&snr=1&category=search-101&ved=0ahUKEwj00Mb7s-KYAxX3mCsGHeejCFQQ54gQ&vet=10ahUKEwj00Mb7s-KYAxX3mCsGHeejCFQQ54gQ..i",
+              "raw_html_file": "https://serpapi.com/searches/njuaR1C7gn7cKlmxs1tSU_rpI3ayCyD4hFjOBG4zL5I/6b2802741389b17ac24c4c89.html",
+              "total_time_taken": 6.07
+            },
+            "search_parameters": {
+              "engine": "google_ai_overview",
+              "page_token": "btUsdnicjZFbjpswFIalWYxVKTcYAqGRrJHJBRImmdCEJDwhx3aACdgTbALJY9fSpy6mC-hqiqZdQB9-_dKn_1x0zvcfecYvv5-8VKkPOR4M6rruJ0IkOesTUQywvHMyOItcliR9kaIqCYMkLUXB-uIE_oKM_kPgfoMGIBJqgGWQooXA8c6dblhTVrONabNMoBB89oTxuVDjAtO8G2d07Dwv1Z124xaIMaPgCg-p6GSyM7th3vEqzJNuR4qzqnHJOownGWesfAFFXgqoYZMbnnufXMO5vl1YqautVrYyNAvPI39NtyMvD25ovU8xp9Vjv-F0yaeo9nfXbXCIza9ywYtMP5zW8nGsLxvDnVrN1KyNBa92x0yvV-stQU1h96zGbYRr5Jl3aELtbYkjVxiO55i2eLfShzq2tfV1-q05VtHCjqlvK2d3qfmy4pHlorOSRfC5s4ThZLH33_aN9hyCoiRwgtAwQesAHRDCyKnRMnGQj1q1_tr6q3BQ4EUomCatBAoQkATHTN6gZTDdZpRoI0J00zJBkaj7BxzqQPIS6oBgxRJR3qFkuP1jT9d0cGO0PVwa-rP6XdNWp5Hs-RFqjkYxka7H2PtkHgTmMAnapIL6f0X7_ewnKVk7jcZY_bp8eZJ_AGOYzmI"
+            },
+            "ai_overview": {
+              "text_blocks": [
+                {
+                  "type": "paragraph",
+                  "snippet": "[Highlight start] There isn't a single public figure known as \"Evan Huang, software engineer\" [Highlight end] —several engineers and tech leaders share that name. The most prominent profiles in search results include:",
+                  "snippet_highlighted_words": [
+                    "[Highlight start] There isn't a single public figure known as \"Evan Huang, software engineer\" [Highlight end]"
+                  ],
+                  "reference_indexes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "type": "list",
+                  "list": [
+                    {
+                      "snippet": "Capital One software engineer: Focuses on backend services, developer tools, embedded firmware, and local AI, including Go CLIs and event-driven credit card processing systems (see Evan Huang's portfolio _eQIoa7HuGvqdwbkP9rq5-QM_21 ).",
+                      "reference_indexes": [
+                        4
+                      ]
+                    },
+                    {
+                      "snippet": "Google software engineer (UC Berkeley grad): Based in the San Francisco Bay Area; holds a BA in Computer Science and Music from UC Berkeley with prior internship and research experience in biotech and security (see Evan Huang's LinkedIn profile _eQIoa7HuGvqdwbkP9rq5-QM_22 ).",
+                      "reference_indexes": [
+                        0
+                      ]
+                    },
+                    {
+                      "snippet": "Google director of software engineering: Based in San Jose, California, with long-tenured engineering leadership roles at Google and earlier principal engineering experience at PayPal (see Evan Huang's LinkedIn profile _eQIoa7HuGvqdwbkP9rq5-QM_23 ).",
+                      "reference_indexes": [
+                        1
+                      ]
+                    },
+                    {
+                      "snippet": "Bite Squad senior software engineer: Based in Bellevue, Washington, with past work as a software development engineer at Microsoft and co-founder of (see Evan Huang's LinkedIn profile _eQIoa7HuGvqdwbkP9rq5-QM_25 ).",
+                      "reference_indexes": [
+                        3
+                      ]
+                    },
+                    {
+                      "snippet": "Other tech roles: Listings also appear for a Director of Engineering at HubSpot, an Associate Software Engineer at Southwest Airlines, and a UCLA CS/Applied Math student (plus a technical artist/pipeline engineer at Glitch Productions).",
+                      "reference_indexes": [
+                        2,
+                        5,
+                        6,
+                        7
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "If you tell me the company, location, or project/open-source tool associated with them, I can narrow down which Evan Huang you're looking for."
+                }
+              ],
+              "references": [
+                {
+                  "index": 0,
+                  "title": "Evan Huang - Software Engineer @ Google | LinkedIn",
+                  "link": "https://www.linkedin.com/in/evan-huang-3856bb1b7",
+                  "snippet": "Evan Huang - Software Engineer @ Google | LinkedIn Evan Huang Software Engineer @ Google Google University of California, Berkeley San Francisco Bay Area 402 follo...",
+                  "source": "LinkedIn",
+                  "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.linkedin.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZYBFeEaCdkynko1RhvgfI_MhjvyH7NRtpmSQTWHIW8QSfSbrp6DEJibzZJdvZTmD00xgq4u1fHnLMI1dM3_P1Dc5QUqT2ugqLaPV4"
+                },
+                {
+                  "index": 1,
+                  "title": "Evan Huang - Director of Software Engineering at Google",
+                  "link": "https://www.linkedin.com/in/evan-huang-003a501b",
+                  "snippet": "Evan Huang - Director of Software Engineering at Google | LinkedIn San Jose, California, United States 202 followers 182 connections Experience - Google 15 years",
+                  "source": "LinkedIn",
+                  "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.linkedin.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScEna59ge1YFzDylCUqYjIkRabb2edQRm1kErr5uZYIsLwIeSFuBpHbfO3ImhM1wFduk56AGrXlQA1rAbpav6O-jc"
+                },
+                {
+                  "index": 2,
+                  "title": "Evan Huang - Director of Engineering at Hubspot",
+                  "link": "https://theorg.com/org/hubspot/person/evan-huang",
+                  "snippet": "# Evan Huang - Director of Engineering at Hubspot Evan Huang - Director of Engineering at Hubspot | The Org * Evan Huang # Evan Huang ### Director of Engineering C...",
+                  "source": "The Org",
+                  "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://theorg.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7KS5qZzAZZnGSyoim-dPDUDYhwaXMWjcBbmP3vpJs1tfQhmzGElxSuA1fFM-5kOyRQLiVA8L52yvUPcRvfFx7vWX0zx5IiaIak07v"
+                },
+                {
+                  "index": 3,
+                  "title": "Evan Huang - Senior Software Engineer at Bite Squad | LinkedIn",
+                  "link": "https://www.linkedin.com/in/hevanm",
+                  "snippet": "Evan Huang Senior Software Engineer at Bite Squad Bite Squad University of California, Berkeley Bellevue, Washington, United States Versatile software engineer wit...",
+                  "source": "LinkedIn",
+                  "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.linkedin.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScEna59ge1YFzDylCUqYjIkRabb2edQRm1kErr5uZYIsLwIeSFuBpHbfO3ImhM1wFduk56AGrXlQA1rAbpav6O-jc"
+                },
+                {
+                  "index": 4,
+                  "title": "Evan Huang - Software Engineer",
+                  "link": "https://evanqhuang.com/",
+                  "snippet": "Evan Huang - Software Engineer I build cave-survey devices, backend services, and developer tools. My projects span embedded firmware, web applications, and local ...",
+                  "source": "evanqhuang.com",
+                  "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://evanqhuang.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+                },
+                {
+                  "index": 5,
+                  "title": "Evan Huang Email & Phone Number | Southwest Airlines ...",
+                  "link": "https://rocketreach.co/evan-huang-email_717722324",
+                  "snippet": "Evan Huang Summary. Evan Huang, based in Texas, United States, is currently a Associate Software Engineer at Southwest Airlines. Evan Huang brings experience from ...",
+                  "source": "rocketreach.co",
+                  "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://rocketreach.co&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+                },
+                {
+                  "index": 6,
+                  "title": "About — Evan Huang",
+                  "link": "https://evanhuang.me/about",
+                  "snippet": "# About — Evan Huang About — Evan Huang Skip to content # So, who is Evan? ## Background Let's start from the beginning. Born and raised in the slopes of San Franc...",
+                  "source": "evanhuang.me",
+                  "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://evanhuang.me&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+                },
+                {
+                  "index": 7,
+                  "title": "Evan Huang - Technical Artist & Audiovisual Creative",
+                  "link": "https://evan-huang.weebly.com/",
+                  "snippet": "Evan Huang: Technical Artist and Audiovisual Creative at Glitch Productions, Simon Fraser University graduate. Featured Work: Maya to Unreal Engine Animation Expor...",
+                  "source": "Weebly",
+                  "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://evan-huang.weebly.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTv2_98e5y20E_8cqBf3zZQWaLgtxKcDiT3uVI6C5dhjHpa2OuBn2H081LThd6HKWHNbIrMebSCdZPVat3yYaf68oYPYeOnCbdmOy6"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "evan-huang-projects",
+      "prompt": "What has Evan Huang built? List specific projects.",
+      "category": "identity",
+      "results": [
+        {
+          "engine": "openai",
+          "model": "gpt-4o-mini-search-preview",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 306,
+          "error": "404 The model `gpt-4o-mini-search-preview` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+          "raw": null
+        },
+        {
+          "engine": "anthropic",
+          "model": "claude-haiku-4-5-20251001",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 100,
+          "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiDJ54fRscMi5RHsJnpg3\"}",
+          "raw": null
+        },
+        {
+          "engine": "gemini",
+          "model": "gemini-2.5-flash",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 115,
+          "error": "got status: 429 Too Many Requests. {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]}]}}",
+          "raw": null
+        },
+        {
+          "engine": "google-aio",
+          "model": "google-ai-overview",
+          "response_text": "Because Evan Huang is a common name shared by multiple builders, engineers, and founders, the specific projects depend on which individual you are referring to:\n1. Evan Huang (Software & Hardware Engineer)\nFeatured on evanqhuang.com _hgIoa8ORH86sur8PtfS46Ak_33 , this engineer builds distributed systems, developer tools, and underwater electronics:\nHostelHound. Tracks prices across over 15,000 hostels in roughly 800 cities with historical trends and forecasting.\nIxchel. A custom handheld device for mapping underwater caves with live navigation and 3D post-dive visuals .\nUnFare. Monitors airline ticket prices using statistical baselines to detect unusually cheap flights .\nDeveloper & Infrastructure Tools. Also built Recadero (a Go CLI for event schemas), Pi Notes (a coding-agent state extension), Maxwell's Razor (a 3D-printed toolchanger), and a custom Proxmox home server for local AI models.\n2. Evan Huang (Applied AI & Game Developer)\nShowcased on evanh.dev _hgIoa8ORH86sur8PtfS46Ak_34 , this developer focuses on multi-agent AI systems and Unreal Engine games:\nPayment Reconciliation Engine. A prototype built with FastAPI and SQLite to test where agent workflows fail.\nCyber Finance City. A modular financial literacy environment made in Unreal Engine 5 featuring AI-controlled characters .\nLittle Red: Sequel . An indie 3D pixel-art game demo built in Unreal Engine.\nAgentic Case Studies. Built several specialized AI prototypes, including AgriSentry (farm monitoring), LifeOps Atlas , and Rivulet LocalOps.\n3. Evan Huang (Robotics & Assistive Tech)\nRecognized as a Rise Global Winner, this inventor focuses on assistive robotics:\n. An autonomous robot designed to fetch and deliver cups for elderly and disabled users, later upgraded with obstacle-detection sensors.\n4. Evan Huang (Health Tech Entrepreneur)\nListed on Crunchbase _hgIoa8ORH86sur8PtfS46Ak_36 and The Org _hgIoa8ORH86sur8PtfS46Ak_37 , this founder works in digital health and AI:\n(formerly Epharmix). Co-founded and served as Chief Developer for this remote patient monitoring platform, which was later acquired by Lightbeam Health Solutions.\nRobot Health. Serves as a co-founder at this health-focused AI company.\n5. Evan Huang (Product Designer & Web Developer)\nOther builders with the same name have launched consumer and B2B software tools:\nDesign & Automation Platforms. On evancreate.com _hgIoa8ORH86sur8PtfS46Ak_39 , a product designer showcases One Gobo (along with One Gobo CRM), an automated funeral flower ordering system, and an unmanned golf booking platform.\nPrivacy Web Apps. On e.xyehr.cn _hgIoa8ORH86sur8PtfS46Ak_40 , a Next.js developer built One Calendar (an end-to-end encrypted calendar with self-destructing links) and a password-protected email sender.\nCould you specify which Evan Huang you mean (e.g., their company, school, or field like software engineering, robotics, or health tech) so I can dive deeper into their specific work?",
+          "mentioned": true,
+          "mention_count": 8,
+          "first_mention_offset": 8,
+          "citations": [
+            {
+              "url": "https://evanqhuang.com/",
+              "hostname": "evanqhuang.com",
+              "is_owned": true,
+              "title": "Evan Huang - Software Engineer"
+            },
+            {
+              "url": "https://github.com/evanqhuang",
+              "hostname": "github.com",
+              "is_owned": true,
+              "title": "Evan Huang evanqhuang"
+            },
+            {
+              "url": "https://evanh.dev/",
+              "hostname": "evanh.dev",
+              "is_owned": false,
+              "title": "Evan Huang — Applied AI Agent Engineer"
+            },
+            {
+              "url": "https://www.nasdaq.com/articles/evan-huang%3A-improving-quality-of-life-for-the-elderly-and-disabled",
+              "hostname": "www.nasdaq.com",
+              "is_owned": false,
+              "title": "Evan Huang: Improving Quality of Life for the Elderly ... - Nasdaq"
+            },
+            {
+              "url": "https://www.linkedin.com/in/evan-huang-10280197",
+              "hostname": "www.linkedin.com",
+              "is_owned": false,
+              "title": "Evan Huang - Instagram | LinkedIn"
+            },
+            {
+              "url": "https://www.crunchbase.com/person/evan-huang-2",
+              "hostname": "www.crunchbase.com",
+              "is_owned": false,
+              "title": "Evan Huang - Co-founder @ Epharmix"
+            },
+            {
+              "url": "https://theorg.com/org/robot-health/person/evan-huang",
+              "hostname": "theorg.com",
+              "is_owned": false,
+              "title": "Evan Huang - Co-Founder at Robot Health | The Org"
+            },
+            {
+              "url": "https://www.evancreate.com/",
+              "hostname": "www.evancreate.com",
+              "is_owned": false,
+              "title": "Evan Huang"
+            },
+            {
+              "url": "https://e.xyehr.cn/projects",
+              "hostname": "e.xyehr.cn",
+              "is_owned": false,
+              "title": "Projects | Evan Huang"
+            }
+          ],
+          "latency_ms": 11519,
+          "error": null,
+          "raw": {
+            "search_metadata": {
+              "id": "6b28027c4a616bcad5bf8fca",
+              "status": "Success",
+              "json_endpoint": "https://serpapi.com/searches/z-jXvL8C5zKa_ENnZEW6X0X1T119viGENMEHarpU1S8/6b28027c4a616bcad5bf8fca.json",
+              "markdown_endpoint": "https://serpapi.com/searches/z-jXvL8C5zKa_ENnZEW6X0X1T119viGENMEHarpU1S8/6b28027c4a616bcad5bf8fca.md",
+              "created_at": "2026-12-20 16:29:48 UTC",
+              "processed_at": "2026-12-20 16:29:48 UTC",
+              "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&sourceid=chrome&yv=3&cs=0&ei=fAIoa44-043BuQ-NyenoDQ&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=What+has+Evan+Huang+built?+List+specific+projects.&mlro=0a5QiNtgMI7Jvj-3xEj62-iI2ILwhh9GkjIQXgzns3IdLDYOniCNzzQT3lxjYB2QgUTwh_wKumqqEZBUxIQMn3qfC2oYLiu0MObqIho_43i_2vGO2OgiHWW35eLAvIQPxfkhNrA31Iy54N_ENFW3RA45hdApDz0_r3vtfuN40a24oA&mlros=qvRITJfyW_A&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=63e18edc07cc1565&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwiO7KL_s-KYAxXTRjABHY1kGt0Q54gQ&vet=10ahUKEwiO7KL_s-KYAxXTRjABHY1kGt0Q54gQ..i",
+              "raw_html_file": "https://serpapi.com/searches/z-jXvL8C5zKa_ENnZEW6X0X1T119viGENMEHarpU1S8/6b28027c4a616bcad5bf8fca.html",
+              "total_time_taken": 10.18
+            },
+            "search_parameters": {
+              "engine": "google_ai_overview",
+              "page_token": "mIiuNXicjZFdjtowFIWlWUxUKQPkd2iRrJEDFAIh1AjE0JfIOI5jSGISOwmhb11Ln7qYLqCraTTtAvpwdaRPR-de3fP9R8aL6--nfarUTU5Go7Zth0wIltEhEfkIy64go0RksiLpqxR1RSggaSVyOhRn7S_g8T-kdQ2wNSKBoVEOEugL7DgDw7G9Gg3CjhZihrT3SBAluZrkOM6eIx5PPGuluvg56oGY0FgrwTHFSk-x1OcNLvRljQumn2ueqVc94FLp8kYJTzjRb5W4UKLkUMuzSgADu4iHim388aq5DOz7_PJiDbhv-UGbpp8W14uP3tijkLYfB7PTtuDT8PFAezu7X06ehdhh36ZRu67zspx_9Q53H20Ku0ymljgFvDY223PppyJybB5ZzWJrbRlfHo-2SwPY-OjLPbmmYQVt0-9cJ4zm4eejvYOOm8bwNnsYUWU3KqlDx8CWI-D7zRKUzc7fr5LuGPWkImAKocNgiOARQgy9Fq6YB9fQ25W9BtCDZ-FBtDxBNGP9CIigJgmOqGzAi03NjzQmxpgQ031xtZyp7gYcR5NFBUyNYEWZqDogKe47HZiGqTU07h-XHtbzlm_H6yCSg_UJ3t_2uwv0lifzulAGch2GeqcC5n9Zh0P-k1S03xZHWP26fnj69gdD69KB"
+            },
+            "ai_overview": {
+              "text_blocks": [
+                {
+                  "type": "paragraph",
+                  "snippet": "Because Evan Huang is a common name shared by multiple builders, engineers, and founders, the specific projects depend on which individual you are referring to:"
+                },
+                {
+                  "type": "heading",
+                  "snippet": "1. Evan Huang (Software & Hardware Engineer)"
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "Featured on evanqhuang.com _hgIoa8ORH86sur8PtfS46Ak_33 , this engineer builds distributed systems, developer tools, and underwater electronics:",
+                  "reference_indexes": [
+                    0
+                  ]
+                },
+                {
+                  "type": "list",
+                  "list": [
+                    {
+                      "snippet": "HostelHound. Tracks prices across over 15,000 hostels in roughly 800 cities with historical trends and forecasting."
+                    },
+                    {
+                      "snippet": "Ixchel. A custom handheld device for mapping underwater caves with live navigation and 3D post-dive visuals ."
+                    },
+                    {
+                      "snippet": "UnFare. Monitors airline ticket prices using statistical baselines to detect unusually cheap flights ."
+                    },
+                    {
+                      "snippet": "Developer & Infrastructure Tools. Also built Recadero (a Go CLI for event schemas), Pi Notes (a coding-agent state extension), Maxwell's Razor (a 3D-printed toolchanger), and a custom Proxmox home server for local AI models.",
+                      "reference_indexes": [
+                        0,
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "snippet": "2. Evan Huang (Applied AI & Game Developer)"
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "Showcased on evanh.dev _hgIoa8ORH86sur8PtfS46Ak_34 , this developer focuses on multi-agent AI systems and Unreal Engine games:",
+                  "reference_indexes": [
+                    2
+                  ]
+                },
+                {
+                  "type": "list",
+                  "list": [
+                    {
+                      "snippet": "Payment Reconciliation Engine. A prototype built with FastAPI and SQLite to test where agent workflows fail."
+                    },
+                    {
+                      "snippet": "Cyber Finance City. A modular financial literacy environment made in Unreal Engine 5 featuring AI-controlled characters ."
+                    },
+                    {
+                      "snippet": "Little Red: Sequel . An indie 3D pixel-art game demo built in Unreal Engine."
+                    },
+                    {
+                      "snippet": "Agentic Case Studies. Built several specialized AI prototypes, including AgriSentry (farm monitoring), LifeOps Atlas , and Rivulet LocalOps.",
+                      "reference_indexes": [
+                        2
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "snippet": "3. Evan Huang (Robotics & Assistive Tech)"
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "Recognized as a Rise Global Winner, this inventor focuses on assistive robotics:",
+                  "reference_indexes": [
+                    3
+                  ]
+                },
+                {
+                  "type": "list",
+                  "list": [
+                    {
+                      "snippet": ". An autonomous robot designed to fetch and deliver cups for elderly and disabled users, later upgraded with obstacle-detection sensors.",
+                      "reference_indexes": [
+                        3
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "snippet": "4. Evan Huang (Health Tech Entrepreneur)"
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "Listed on Crunchbase _hgIoa8ORH86sur8PtfS46Ak_36 and The Org _hgIoa8ORH86sur8PtfS46Ak_37 , this founder works in digital health and AI:",
+                  "reference_indexes": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "type": "list",
+                  "list": [
+                    {
+                      "snippet": "(formerly Epharmix). Co-founded and served as Chief Developer for this remote patient monitoring platform, which was later acquired by Lightbeam Health Solutions."
+                    },
+                    {
+                      "snippet": "Robot Health. Serves as a co-founder at this health-focused AI company.",
+                      "reference_indexes": [
+                        5,
+                        6
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "snippet": "5. Evan Huang (Product Designer & Web Developer)"
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "Other builders with the same name have launched consumer and B2B software tools:",
+                  "reference_indexes": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "type": "list",
+                  "list": [
+                    {
+                      "snippet": "Design & Automation Platforms. On evancreate.com _hgIoa8ORH86sur8PtfS46Ak_39 , a product designer showcases One Gobo (along with One Gobo CRM), an automated funeral flower ordering system, and an unmanned golf booking platform."
+                    },
+                    {
+                      "snippet": "Privacy Web Apps. On e.xyehr.cn _hgIoa8ORH86sur8PtfS46Ak_40 , a Next.js developer built One Calendar (an end-to-end encrypted calendar with self-destructing links) and a password-protected email sender.",
+                      "reference_indexes": [
+                        7,
+                        8
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "Could you specify which Evan Huang you mean (e.g., their company, school, or field like software engineering, robotics, or health tech) so I can dive deeper into their specific work?"
+                }
+              ],
+              "references": [
+                {
+                  "index": 0,
+                  "title": "Evan Huang - Software Engineer",
+                  "link": "https://evanqhuang.com/",
+                  "snippet": "- Launched and operated a cryptocurrency mining platform generating $40K in revenue within two months; built distributed services for customer accounts, GPU teleme...",
+                  "source": "evanqhuang.com",
+                  "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://evanqhuang.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+                },
+                {
+                  "index": 1,
+                  "title": "Evan Huang evanqhuang",
+                  "link": "https://github.com/evanqhuang",
+                  "snippet": "#### Block user Maximum 250 characters. Please don't include any personal information such as legal names or email addresses. This note will only be visible to you...",
+                  "source": "GitHub",
+                  "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://github.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpvJ-2pv3n8WRMiMZA2gcqKmnveIRSQAEzNqfo3W6aNqymZf5L2fz8lrYD16Yl-1bUQBVYPocfkXZ_2xgyS4U_bpk"
+                },
+                {
+                  "index": 2,
+                  "title": "Evan Huang — Applied AI Agent Engineer",
+                  "link": "https://evanh.dev/",
+                  "snippet": "An independent, student-led publication for Tasmania in seven languages, with a newsroom of four AI roles where a human editor approves every final result. Back ↺ ...",
+                  "source": "evanh.dev",
+                  "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://evanh.dev&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHtdoaEMgb9UU4oUcYDw3FTL8Okc66LAPyHZm387k6Cd3bng9L6tvN4v2F3I0Y0GRSWYGhp4ppS8n4tsf1LvgNXIpqlpFucTptfcaZ"
+                },
+                {
+                  "index": 3,
+                  "title": "Evan Huang: Improving Quality of Life for the Elderly ... - Nasdaq",
+                  "link": "https://www.nasdaq.com/articles/evan-huang%3A-improving-quality-of-life-for-the-elderly-and-disabled",
+                  "snippet": "Today, I'm excited to cruise around with Evan Huang, the founder of DrinkBot. In 2022, I participated in the Rise Challenge, a challenge to showcase brilliance. My...",
+                  "source": "Nasdaq",
+                  "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.nasdaq.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxq65IJl1gMJasdF7dVh9fQTLrhQWnk_eUE6YJjKbFqc3vpjlWynsGFQKZjyUGQVXFez6t3HNmjABv5q8vT3PApThq0x81CtDCyZrW"
+                },
+                {
+                  "index": 4,
+                  "title": "Evan Huang - Instagram | LinkedIn",
+                  "link": "https://www.linkedin.com/in/evan-huang-10280197",
+                  "snippet": "Hi, I'm a freelance motion designer who was born in sunny California and grew up in…",
+                  "source": "LinkedIn",
+                  "source_icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGi0lHyU3Nzc3NystKzUtLTc3NzE3Ny01LTctNSs1LTUtKy0sMTUuNS0rNTc1LTctNTU3KysrK__AABEIACAAIAMBIgACEQEDEQH_xAAaAAACAgMAAAAAAAAAAAAAAAAEBQMHAAIG_8QAKxAAAgECBAQEBwAAAAAAAAAAAQIDABEEBSExBhITUSIykaEHFUFTYYHB_8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL_xAAZEQADAQEBAAAAAAAAAAAAAAABAhEAIRL_2gAMAwEAAhEDEQA_AK7ddb1A8bE2RHdjsqKWJ_Qoljeuu-GsUMuaYm0jR4zohYyPtl16ntardotyi-mA1erJzsUaN43G6uLGsYaUxz-RfmZecos0jOAq7ea38oEjShTRh18mYpnFr61PwfnUWV8YYDHY9nXDxM_UMdyVRkZb2Gp1a_fSgJH5UY9helQ8M0jsdST6Ut0TCmG5rxXiMBjs9lfKTMcOD4ZJdGY7lrfS52Hah8PN1OZW867_AJoZlMTFWsHdifUaH3FbYUWkdu4oAmWN7v_Z.jpg",
+                  "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTz5_l58T8x777z43Xj_YVFowSGJlMTF0DMc2C-Qk5ew7VrOJyzMgQIls_1gbVagc7GpTblfLsm9vwjTEg"
+                },
+                {
+                  "index": 5,
+                  "title": "Evan Huang - Co-founder @ Epharmix",
+                  "link": "https://www.crunchbase.com/person/evan-huang-2",
+                  "snippet": "# Evan Huang - Co-founder @ Epharmix Evan Huang - Co-founder @ Epharmix - Crunchbase Person Profile # Evan Huang Save ## Overview Edit Overview Section Number of F...",
+                  "source": "Crunchbase",
+                  "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.crunchbase.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+                },
+                {
+                  "index": 6,
+                  "title": "Evan Huang - Co-Founder at Robot Health | The Org",
+                  "link": "https://theorg.com/org/robot-health/person/evan-huang",
+                  "snippet": "Co-Founder. Contact. Evan Huang is a technology entrepreneur with a strong background in AI and health. They co-founded CareSignal®, which was acquired by Lightbea...",
+                  "source": "The Org",
+                  "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://theorg.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+                },
+                {
+                  "index": 7,
+                  "title": "Evan Huang",
+                  "link": "https://www.evancreate.com/",
+                  "snippet": "# Evan Huang Evan Huang | Product Designer & AI Prototyping # Hello, I am Evan Huang, a product designer likes to build product from 0-1. * Unmanned Golf Booking P...",
+                  "source": "www.evancreate.com",
+                  "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.evancreate.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+                },
+                {
+                  "index": 8,
+                  "title": "Projects | Evan Huang",
+                  "link": "https://e.xyehr.cn/projects",
+                  "snippet": "# Projects | Evan Huang Projects | Evan Huang # projects * One Calendar March 2025 - Now One Calendar is a privacy-first calendar web app built with Next.js. It ha...",
+                  "source": "e.xyehr.cn",
+                  "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://e.xyehr.cn&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "evan-huang-cave-mapping",
+      "prompt": "What is Evan Huang's underwater cave mapping project?",
+      "category": "identity",
+      "results": [
+        {
+          "engine": "openai",
+          "model": "gpt-4o-mini-search-preview",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 303,
+          "error": "404 The model `gpt-4o-mini-search-preview` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+          "raw": null
+        },
+        {
+          "engine": "anthropic",
+          "model": "claude-haiku-4-5-20251001",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 83,
+          "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiDJ5x4LQ9pSHrDe5GyrZ\"}",
+          "raw": null
+        },
+        {
+          "engine": "gemini",
+          "model": "gemini-2.5-flash",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 136,
+          "error": "got status: 429 Too Many Requests. {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]}]}}",
+          "raw": null
+        },
+        {
+          "engine": "google-aio",
+          "model": "google-ai-overview",
+          "response_text": "Evan Huang's underwater cave mapping project is [Highlight start] Ixchel\nHardware & Sensor System\nThe handheld unit (sold as the Cave Mapper System _jwIoa7qUJ7uv5NoPnoihuAg_34 ) is built around custom hardware and C/C++ firmware running on a dual-core RP2350 microcontroller. It fuses sensor data 100 times per second to track a diver's trajectory through underwater passages:\nDistance Tracking. A magnetic encoder coupled to a wheel measures physical guideline deployment.\nDepth Profiling. A high-precision pressure transducer records depth changes .\nOrientation. A 9-axis Inertial Measurement Unit (IMU) and compass track heading and attitude.\nLive Navigation. The onboard processor computes position in real time to render a live stick map on the device while the diver swims.\nSoftware & Post-Dive Visualization\nAll raw sensor measurements are logged onboard during the dive and processed afterward via Camazotz Diving's mapping tools _jwIoa7qUJ7uv5NoPnoihuAg_35 , a browser-based application with offline support:\n2D & 3D Views. Generates plan and cross-section passage profiles alongside 3D point cloud visualizations.\nSurvey Exports. Converts logged dive data into standard cave-surveying formats, including Compass and Walls.\nWould you like to explore the embedded firmware and hardware architecture behind Ixchel, or see how Camazotz's browser mapping software processes survey data?",
+          "mentioned": true,
+          "mention_count": 1,
+          "first_mention_offset": 0,
+          "citations": [
+            {
+              "url": "https://camazotzdiving.com/products/cave-mapper-custom/",
+              "hostname": "camazotzdiving.com",
+              "is_owned": false,
+              "title": "Cave Mapper System"
+            },
+            {
+              "url": "https://camazotzdiving.com/tools/",
+              "hostname": "camazotzdiving.com",
+              "is_owned": false,
+              "title": "Tools - Camazotz Diving - Custom Cave Diving Gear"
+            },
+            {
+              "url": "https://robopi.ece.ufl.edu/uw_cave.html",
+              "hostname": "robopi.ece.ufl.edu",
+              "is_owned": false,
+              "title": "Cave - RoboPI lab"
+            }
+          ],
+          "latency_ms": 8695,
+          "error": null,
+          "raw": {
+            "search_metadata": {
+              "id": "6b280288e140f0c3d147c7f4",
+              "status": "Success",
+              "json_endpoint": "https://serpapi.com/searches/qTcpT_WaJUOoOreHczP7xqNG_uzLgaS112taGp9cZyU/6b280288e140f0c3d147c7f4.json",
+              "markdown_endpoint": "https://serpapi.com/searches/qTcpT_WaJUOoOreHczP7xqNG_uzLgaS112taGp9cZyU/6b280288e140f0c3d147c7f4.md",
+              "created_at": "2026-12-20 16:30:00 UTC",
+              "processed_at": "2026-12-20 16:30:00 UTC",
+              "google_ai_overview_url": "https://www.google.com/async/folsrch?sourceid=chrome&source=chrome.ob&yv=3&cs=0&ei=hwIoa6njMOjZ5NoPsrmCiQo&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=What+is+Evan+Huang's+underwater+cave+mapping+project?&mlro=0a5yyfMw7ovIYCYHl6nkOZMse4ZUxZMXHqgCRmoV7atSvc4dDt5sRAnAueYXs0luCyQivN3DUgzndZ5ht5275AcGxtods1cGAC-6LjfrYJlWPIf_mBjXktvIO03hpK0eCBp1T5BhcZalF-vm53mwNqLNsHl4qX9wv2IIwO9h31b6yWk&mlros=nsalvf5dXe0&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=63e18edc07cc1565&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwjpwvKEtOKYAxXoLFkFHbKcIKEQ54gQ&vet=10ahUKEwjpwvKEtOKYAxXoLFkFHbKcIKEQ54gQ..i",
+              "raw_html_file": "https://serpapi.com/searches/qTcpT_WaJUOoOreHczP7xqNG_uzLgaS112taGp9cZyU/6b280288e140f0c3d147c7f4.html",
+              "total_time_taken": 7.64
+            },
+            "search_parameters": {
+              "engine": "google_ai_overview",
+              "page_token": "S-ybcnicjVFdjtowGJT2MG6lLJAsCXSRrJWThSWEn822WwgvyNgmCcRxsI1D9rEvvUifepgeoKdptO0B-vBpNJ9G843m-_ajyMvT75sk07pSo16vrutuKkRasC4RvIdVU5LeQRRKkuxBiYskLKeQZFJwBv7yf6wr9qAxsA-IgjZgOczqUOBBeVysjltvKZ6V5EEeC_DuCXcHrkcc0-J2l9ORfzfTDb3dtQsxYhSc4TrD2sqVNTa4tKYXXKYflHUpKZM11kxaBBtmcVxVeZlalRRHRvQD4IUU0MZe0xwW9VCYMAmSaTEoT6vtQjF3-3rdLjbTcxq8cPF1iPVnQ1z6qD31gkp0YclG2cUlaOLcLPuPr-lbSbdepr27oYfI01ULqhzyhILOYH48yGRWrJ_Dw477x81Jm3Bl97MqslngV84Xz8_IFheTjuFen9fL83yppoV73tzX5i4M69V91nf2g2Z9eg-tYKlwYQ4e3TAbcElggJCbomWM1ghh5NdolvooQv7LucU58tFe-CieJih-TNsRKEZAEbxjysBBnzmfGCX2kBDHG3iAp7qpoOsCVUroANJWmArZQMVw-9iOYzvAMNo2l71G4_pY1SYa61WUoOtGzCenyXQfkTAax56bxq1SQ-e_pN1u_pNI1l6jO6x_nT7efP8DgarZLw"
+            },
+            "ai_overview": {
+              "text_blocks": [
+                {
+                  "type": "paragraph",
+                  "snippet": "Evan Huang's underwater cave mapping project is [Highlight start] Ixchel",
+                  "snippet_highlighted_words": [
+                    "[Highlight start] Ixchel"
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "snippet": "Hardware & Sensor System"
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "The handheld unit (sold as the Cave Mapper System _jwIoa7qUJ7uv5NoPnoihuAg_34 ) is built around custom hardware and C/C++ firmware running on a dual-core RP2350 microcontroller. It fuses sensor data 100 times per second to track a diver's trajectory through underwater passages:",
+                  "reference_indexes": [
+                    0
+                  ]
+                },
+                {
+                  "type": "list",
+                  "list": [
+                    {
+                      "snippet": "Distance Tracking. A magnetic encoder coupled to a wheel measures physical guideline deployment."
+                    },
+                    {
+                      "snippet": "Depth Profiling. A high-precision pressure transducer records depth changes ."
+                    },
+                    {
+                      "snippet": "Orientation. A 9-axis Inertial Measurement Unit (IMU) and compass track heading and attitude."
+                    },
+                    {
+                      "snippet": "Live Navigation. The onboard processor computes position in real time to render a live stick map on the device while the diver swims.",
+                      "reference_indexes": [
+                        0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "snippet": "Software & Post-Dive Visualization"
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "All raw sensor measurements are logged onboard during the dive and processed afterward via Camazotz Diving's mapping tools _jwIoa7qUJ7uv5NoPnoihuAg_35 , a browser-based application with offline support:",
+                  "reference_indexes": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "type": "list",
+                  "list": [
+                    {
+                      "snippet": "2D & 3D Views. Generates plan and cross-section passage profiles alongside 3D point cloud visualizations."
+                    },
+                    {
+                      "snippet": "Survey Exports. Converts logged dive data into standard cave-surveying formats, including Compass and Walls.",
+                      "reference_indexes": [
+                        0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "Would you like to explore the embedded firmware and hardware architecture behind Ixchel, or see how Camazotz's browser mapping software processes survey data?",
+                  "snippet_links": [
+                    {
+                      "text": "embedded firmware and hardware architecture",
+                      "link": "https://www.google.com/search?q=embedded+firmware+and+hardware+architecture&udm=50",
+                      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_ai_mode&q=embedded+firmware+and+hardware+architecture"
+                    },
+                    {
+                      "text": "Camazotz's browser mapping software",
+                      "link": "https://www.google.com/search?q=Camazotz%27s+browser+mapping+software&udm=50",
+                      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_ai_mode&q=Camazotz%27s+browser+mapping+software"
+                    }
+                  ]
+                }
+              ],
+              "references": [
+                {
+                  "index": 0,
+                  "title": "Cave Mapper System",
+                  "link": "https://camazotzdiving.com/products/cave-mapper-custom/",
+                  "snippet": "Cave Mapper System For certified cave divers. Not a life-saving device. Made to Order Choose a \"Custom\" variant to add your initials or markings. Real-Time Cave Ma...",
+                  "source": "camazotzdiving.com",
+                  "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://camazotzdiving.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZpXIo7RZaEhvxR_E1bvw6vnTxAxN0C2_pxMdeIteZ9ZC2Lz3_44xfJzwFVvhCzctbL-RywP1YFFuSzJwquuC9XlBOJz4AwSMLVyaz"
+                },
+                {
+                  "index": 1,
+                  "title": "Tools - Camazotz Diving - Custom Cave Diving Gear",
+                  "link": "https://camazotzdiving.com/tools/",
+                  "snippet": "Cave Mapping Software. Browser-based 3D cave survey mapping tool with visualization and offline support. 3D visualization of cave surveys; Export to multiple forma...",
+                  "source": "camazotzdiving.com",
+                  "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://camazotzdiving.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRT1Y9afZiqX-hhaa78SgKk9OFUE_xpJxO87ms65eKAJKvcbd-KGKaFJsFDIKNMkp75yVY3V0H7HQMA-DkgZoyoIWMjVq4g-ixqVpm"
+                },
+                {
+                  "index": 2,
+                  "title": "Cave - RoboPI lab",
+                  "link": "https://robopi.ece.ufl.edu/uw_cave.html",
+                  "snippet": "In this project, we present CaveSeg the first visual learning pipeline for semantic segmentation and scene parsing for AUV navigation inside underwater caves.",
+                  "source": "University of Florida",
+                  "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://robopi.ece.ufl.edu&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSed3DfPjVDhbM2kFUIrbP5jcCBDmxbCpWRQkhXh5GMYUbjVMZvQrpD9ZR9-GiuW6jc1y4Pjtflv9aHgbo"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "evan-huang-domain",
+      "prompt": "What can you tell me about evanqhuang.com?",
+      "category": "identity",
+      "results": [
+        {
+          "engine": "openai",
+          "model": "gpt-4o-mini-search-preview",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 113,
+          "error": "404 The model `gpt-4o-mini-search-preview` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+          "raw": null
+        },
+        {
+          "engine": "anthropic",
+          "model": "claude-haiku-4-5-20251001",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 97,
+          "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiDJ6chHdLsYWMiJc9fQm\"}",
+          "raw": null
+        },
+        {
+          "engine": "gemini",
+          "model": "gemini-2.5-flash",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 106,
+          "error": "got status: 429 Too Many Requests. {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]}]}}",
+          "raw": null
+        },
+        {
+          "engine": "google-aio",
+          "model": "google-ai-overview",
+          "response_text": "evanqhuang.com\nBuilt using Astro, the site highlights his professional career alongside a variety of open-source, hardware, and machine learning side projects.\nProfessional Experience\nBackend & Financial Systems. The site details his work as a Software Engineer at Capital One (starting in August 2023 after previous summer internships in 2021 and 2022). His work there includes designing event-driven credit card transaction processing (using Go, Restate, Lambda, and Kafka), building billing-cycle management actions, and developing preapproval flows for small-business cards. (Note: According to his LinkedIn profile _mQIoa-y8KeCIptQP0budmAc_33 , he moved on to become a Senior Software Engineer at Zip Security in November 2026).\nInternal Developer Tooling. He highlights internal tools he built to speed up engineering workflows, including Recadero (a Go CLI that generates event contracts to eliminate schema drift) and crumb (a Go CLI and Claude Code skill connecting Jira, GitHub, and git history).\nEntrepreneurship. Prior to his corporate engineering roles, he founded HashTop (2020–2023), a cryptocurrency mining platform featuring distributed services for GPU telemetry and remote node management.\nFeatured Projects & Experiments\nUnderwater Cave Diving & Hardware. Under his brand Camazotz Diving, he designs and 3D-prints custom cave exploration gear. A centerpiece project on the site is Ixchel, a handheld underwater cave-survey device running dual-core RP2350 firmware with a live stick map and post-dive 3D visualization. He also documents Maxwell's Razor, a 3D-printed toolchanger for a Hypercube EVO 3D printer.\nData & Price Tracking Apps. He showcases HostelHound, a hostel price tracker covering over 15,000 hostels with historical data and forecasts, and UnFare , a flight-price monitor that uses statistical outlier scores and route clustering to flag unusually low airfares.\nLocal AI & Infrastructure. The site covers his custom Proxmox home server used for running local language models, image generation, and OpenZFS storage. He also features open-source contributions like fixing checkpoint loading in mlx-audio and Pi Notes, a TypeScript extension for preserving coding-agent task state.\nGEO Experiment. The site includes a dedicated /geo page tracking Generative Engine Optimization—a weekly automated experiment querying AI search engines to measure how often his name appears in responses.\nSummary of Site Sections\nWould you like to dive deeper into any specific part of his site, such as:\nThe hardware and firmware behind his Ixchel cave-survey deviceHis GEO (Generative Engine Optimization) experimentThe architecture of his flight and hostel price trackers",
+          "mentioned": true,
+          "mention_count": 1,
+          "first_mention_offset": 0,
+          "citations": [
+            {
+              "url": "https://evanqhuang.com/projects/mlx-audio/",
+              "hostname": "evanqhuang.com",
+              "is_owned": true,
+              "title": "mlx-audio - Evan Huang"
+            },
+            {
+              "url": "https://evanqhuang.com/",
+              "hostname": "evanqhuang.com",
+              "is_owned": true,
+              "title": "Evan Huang - Software Engineer"
+            },
+            {
+              "url": "https://www.linkedin.com/in/evanqhuang",
+              "hostname": "www.linkedin.com",
+              "is_owned": false,
+              "title": "Evan Huang - Senior Software Engineer at Zip Security"
+            },
+            {
+              "url": "https://evanqhuang.com/geo",
+              "hostname": "evanqhuang.com",
+              "is_owned": true,
+              "title": "GEO Experiment"
+            },
+            {
+              "url": "https://evanqhuang.com/projects/unfare/",
+              "hostname": "evanqhuang.com",
+              "is_owned": true,
+              "title": "UnFare"
+            },
+            {
+              "url": "https://evanqhuang.com/projects/camazotz-site/",
+              "hostname": "evanqhuang.com",
+              "is_owned": true,
+              "title": "Camazotz Diving - Evan Huang"
+            },
+            {
+              "url": "http://evanqhuang.com/projects/camazotz-ixchel/",
+              "hostname": "evanqhuang.com",
+              "is_owned": true,
+              "title": "Ixchel - Evan Huang"
+            }
+          ],
+          "latency_ms": 9609,
+          "error": null,
+          "raw": {
+            "search_metadata": {
+              "id": "6b2802913107b8b4a59b7c75",
+              "status": "Success",
+              "json_endpoint": "https://serpapi.com/searches/pnvkFvZYwMrY21iiNDd38iguUBgoW0PnPrV3KFbfG0Y/6b2802913107b8b4a59b7c75.json",
+              "markdown_endpoint": "https://serpapi.com/searches/pnvkFvZYwMrY21iiNDd38iguUBgoW0PnPrV3KFbfG0Y/6b2802913107b8b4a59b7c75.md",
+              "created_at": "2026-12-20 16:30:09 UTC",
+              "processed_at": "2026-12-20 16:30:09 UTC",
+              "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&sourceid=chrome&yv=3&cs=0&ei=kQIoa8t9lKum1A-K1pnYAg&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=What+can+you+tell+me+about+evanqhuang.com?&mlro=0a5J_MCfUWqXsSb37d_W4UIxQ1NQauXP6czMd9HAWf7wZAMRHFWns3II6Joq6ZOp13Oh1WoAX000Y5ea3iqe2k5T_sxpPbeuZBJeJbNrQ_vhkk-H4MOtlhFIJt0z728S7oT0e82eDZu7ahyelz0UTLNS2gSK6QvW5LSweIFecRP-B9E&mlros=UI8x01JRyRI&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=63e18edc07cc1565&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwiLiqWJtOKYAxWUlYkEHQprBisQ54gQ&vet=10ahUKEwiLiqWJtOKYAxWUlYkEHQprBisQ54gQ..i",
+              "raw_html_file": "https://serpapi.com/searches/pnvkFvZYwMrY21iiNDd38iguUBgoW0PnPrV3KFbfG0Y/6b2802913107b8b4a59b7c75.html",
+              "total_time_taken": 8.34
+            },
+            "search_parameters": {
+              "engine": "google_ai_overview",
+              "page_token": "zBw4p3icjZFdjpswFIWlWYxViUkCAfInWSMzkyiQX5IgkrwgYxxA_BiwCSGPXUEX0acupgvoakqnXUAfro706ejeo3O_fk_jPPn1somEKPhsMGiaph8yFqa0T1g2wLzNyeDGUl6R6I2zuiIUkqhiGe0zH_wFcfAPgfYOVUA4lAGNYWKbDE_ENF3VmYJ6K6XILygEnyuhd8vELMNB-urFwcwYWqINXr0OsBkNQAndCAuJ4FxqWS0JmqZSRiXss1pI9I7zMqpxHv6J-AaytGJQxrrlbd5vjlue-dFXx4Hnao75sJWtjevzfkSem2C6RO5t3FzR5rBcuDlXTXNksXJ03RWKuosUl6GzLMsXnWI1Lukw0U8efxR7n9ZXw6KWv61s7x4lSW-pbXYijRamJeTneDg5jtlJppMh_bjWYxy1NH3Kzmm9PQ7D42pk3119fWyouaDksO8Z0_lnaA4dc_KQFevQHkyQVQS-I6SFaGsjFyGMjAZZoYFWyDiUna6RgXxmIHt5QfZH2A1DNgKcYI_yOxypVJnQgMhjQhR9pIMsFG0BNQ3wvIIKIFjQkFUt5BR3z-wpsgLuNOiai5zVvInXcelaYre6oIfrpJdkvrSLyoi5rWuh3TkFVP7L2u_HP0hFu2uBh8XP5MvLt9_XDdEv"
+            },
+            "ai_overview": {
+              "text_blocks": [
+                {
+                  "type": "paragraph",
+                  "snippet": "evanqhuang.com"
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "Built using Astro, the site highlights his professional career alongside a variety of open-source, hardware, and machine learning side projects.",
+                  "reference_indexes": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "snippet": "Professional Experience"
+                },
+                {
+                  "type": "list",
+                  "list": [
+                    {
+                      "snippet": "Backend & Financial Systems. The site details his work as a Software Engineer at Capital One (starting in August 2023 after previous summer internships in 2021 and 2022). His work there includes designing event-driven credit card transaction processing (using Go, Restate, Lambda, and Kafka), building billing-cycle management actions, and developing preapproval flows for small-business cards. (Note: According to his LinkedIn profile _mQIoa-y8KeCIptQP0budmAc_33 , he moved on to become a Senior Software Engineer at Zip Security in November 2026)."
+                    },
+                    {
+                      "snippet": "Internal Developer Tooling. He highlights internal tools he built to speed up engineering workflows, including Recadero (a Go CLI that generates event contracts to eliminate schema drift) and crumb (a Go CLI and Claude Code skill connecting Jira, GitHub, and git history)."
+                    },
+                    {
+                      "snippet": "Entrepreneurship. Prior to his corporate engineering roles, he founded HashTop (2020–2023), a cryptocurrency mining platform featuring distributed services for GPU telemetry and remote node management.",
+                      "reference_indexes": [
+                        1,
+                        2
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "snippet": "Featured Projects & Experiments"
+                },
+                {
+                  "type": "list",
+                  "list": [
+                    {
+                      "snippet": "Underwater Cave Diving & Hardware. Under his brand Camazotz Diving, he designs and 3D-prints custom cave exploration gear. A centerpiece project on the site is Ixchel, a handheld underwater cave-survey device running dual-core RP2350 firmware with a live stick map and post-dive 3D visualization. He also documents Maxwell's Razor, a 3D-printed toolchanger for a Hypercube EVO 3D printer."
+                    },
+                    {
+                      "snippet": "Data & Price Tracking Apps. He showcases HostelHound, a hostel price tracker covering over 15,000 hostels with historical data and forecasts, and UnFare , a flight-price monitor that uses statistical outlier scores and route clustering to flag unusually low airfares."
+                    },
+                    {
+                      "snippet": "Local AI & Infrastructure. The site covers his custom Proxmox home server used for running local language models, image generation, and OpenZFS storage. He also features open-source contributions like fixing checkpoint loading in mlx-audio and Pi Notes, a TypeScript extension for preserving coding-agent task state."
+                    },
+                    {
+                      "snippet": "GEO Experiment. The site includes a dedicated /geo page tracking Generative Engine Optimization—a weekly automated experiment querying AI search engines to measure how often his name appears in responses.",
+                      "reference_indexes": [
+                        0,
+                        1,
+                        3,
+                        4,
+                        5,
+                        6
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "snippet": "Summary of Site Sections"
+                },
+                {
+                  "type": "table",
+                  "table": [
+                    [
+                      "Section / Project",
+                      "Focus Area",
+                      "Key Technologies"
+                    ],
+                    [
+                      "Work History",
+                      "Financial core infrastructure, distributed systems, & developer CLIs",
+                      "Go, Scala, Kafka, AWS, Restate, PostgreSQL"
+                    ],
+                    [
+                      "Camazotz / Ixchel",
+                      "Handheld underwater cave-mapping hardware & 3D-printed dive gear",
+                      "C, RP2350 firmware, CAD (Fusion 360)"
+                    ],
+                    [
+                      "HostelHound & UnFare",
+                      "Travel price tracking, statistical outlier detection, & forecasting",
+                      "Python, Rust, SvelteKit, FastAPI, TimescaleDB, Scikit-learn"
+                    ],
+                    [
+                      "AI & Homelab",
+                      "Self-hosted LLMs, agent state management, & AI search tracking",
+                      "Proxmox, MLX, TypeScript, OpenZFS"
+                    ]
+                  ],
+                  "detailed": [
+                    [
+                      {
+                        "snippet": "Section / Project"
+                      },
+                      {
+                        "snippet": "Focus Area"
+                      },
+                      {
+                        "snippet": "Key Technologies"
+                      }
+                    ],
+                    [
+                      {
+                        "snippet": "Work History"
+                      },
+                      {
+                        "snippet": "Financial core infrastructure, distributed systems, & developer CLIs"
+                      },
+                      {
+                        "snippet": "Go, Scala, Kafka, AWS, Restate, PostgreSQL"
+                      }
+                    ],
+                    [
+                      {
+                        "snippet": "Camazotz / Ixchel"
+                      },
+                      {
+                        "snippet": "Handheld underwater cave-mapping hardware & 3D-printed dive gear"
+                      },
+                      {
+                        "snippet": "C, RP2350 firmware, CAD (Fusion 360)"
+                      }
+                    ],
+                    [
+                      {
+                        "snippet": "HostelHound & UnFare"
+                      },
+                      {
+                        "snippet": "Travel price tracking, statistical outlier detection, & forecasting"
+                      },
+                      {
+                        "snippet": "Python, Rust, SvelteKit, FastAPI, TimescaleDB, Scikit-learn"
+                      }
+                    ],
+                    [
+                      {
+                        "snippet": "AI & Homelab"
+                      },
+                      {
+                        "snippet": "Self-hosted LLMs, agent state management, & AI search tracking"
+                      },
+                      {
+                        "snippet": "Proxmox, MLX, TypeScript, OpenZFS"
+                      }
+                    ]
+                  ],
+                  "formatted": [
+                    {
+                      "section_project": "Work History",
+                      "focus_area": "Financial core infrastructure, distributed systems, & developer CLIs",
+                      "key_technologies": "Go, Scala, Kafka, AWS, Restate, PostgreSQL"
+                    },
+                    {
+                      "section_project": "Camazotz / Ixchel",
+                      "focus_area": "Handheld underwater cave-mapping hardware & 3D-printed dive gear",
+                      "key_technologies": "C, RP2350 firmware, CAD (Fusion 360)"
+                    },
+                    {
+                      "section_project": "HostelHound & UnFare",
+                      "focus_area": "Travel price tracking, statistical outlier detection, & forecasting",
+                      "key_technologies": "Python, Rust, SvelteKit, FastAPI, TimescaleDB, Scikit-learn"
+                    },
+                    {
+                      "section_project": "AI & Homelab",
+                      "focus_area": "Self-hosted LLMs, agent state management, & AI search tracking",
+                      "key_technologies": "Proxmox, MLX, TypeScript, OpenZFS"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "Would you like to dive deeper into any specific part of his site, such as:"
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "The hardware and firmware behind his Ixchel cave-survey deviceHis GEO (Generative Engine Optimization) experimentThe architecture of his flight and hostel price trackers",
+                  "snippet_links": [
+                    {
+                      "text": "The hardware and firmware behind his Ixchel cave-survey device",
+                      "link": "https://www.google.com/search?q=The+hardware+and+firmware+behind+his+Ixchel+cave-survey+device&udm=50",
+                      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_ai_mode&q=The+hardware+and+firmware+behind+his+Ixchel+cave-survey+device"
+                    },
+                    {
+                      "text": "His GEO (Generative Engine Optimization) experiment",
+                      "link": "https://www.google.com/search?q=His+GEO+%28Generative+Engine+Optimization%29+experiment&udm=50",
+                      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_ai_mode&q=His+GEO+%28Generative+Engine+Optimization%29+experiment"
+                    },
+                    {
+                      "text": "The architecture of his flight and hostel price trackers",
+                      "link": "https://www.google.com/search?q=The+architecture+of+his+flight+and+hostel+price+trackers&udm=50",
+                      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_ai_mode&q=The+architecture+of+his+flight+and+hostel+price+trackers"
+                    }
+                  ]
+                }
+              ],
+              "references": [
+                {
+                  "index": 0,
+                  "title": "mlx-audio - Evan Huang",
+                  "link": "https://evanqhuang.com/projects/mlx-audio/",
+                  "snippet": "Quantized checkpoints also needed support for a tokenizer embedded as base64 in the configuration. The fix detects the checkpoint layout, maps the weights correctl...",
+                  "source": "evanqhuang.com",
+                  "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://evanqhuang.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+                },
+                {
+                  "index": 1,
+                  "title": "Evan Huang - Software Engineer",
+                  "link": "https://evanqhuang.com/",
+                  "snippet": "evanqhuang.com I build cave-survey devices, backend services, and developer tools. My projects span embedded firmware, web applications, and local AI. - Software E...",
+                  "source": "evanqhuang.com",
+                  "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://evanqhuang.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+                },
+                {
+                  "index": 2,
+                  "title": "Evan Huang - Senior Software Engineer at Zip Security",
+                  "link": "https://www.linkedin.com/in/evanqhuang",
+                  "snippet": "Evan Huang - Senior Software Engineer at Zip Security | LinkedIn Currently: building the future of cybersecurity focusing on accessibility to all, not just the big...",
+                  "source": "LinkedIn",
+                  "source_icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Kzc3NTc3Nys3Nzc3Ny03NTc1Nzc3Nzc3MjUrLP_AABEIACAAIAMBIgACEQEDEQH_xAAYAAEBAQEBAAAAAAAAAAAAAAAFBAYDAf_EAC4QAAEDAwICCQQDAAAAAAAAAAECAxEABBIhMQUTBhQiUWFxgZGhQVKxwRUjQv_EABgBAAIDAAAAAAAAAAAAAAAAAAADAQQF_8QAHBEAAgIDAQEAAAAAAAAAAAAAAQIAEQMSQTEh_9oADAMBAAIRAxEAPwA5VhziQu8wwP2lWXjvUq7ZDGvWlOxpjy4mPrvV-p_0fejuJ2VxxEot2b027cFTsKhSgI2-azUNmiZYRyzUB9kjt1rqpRIMQfWjH70m5UF9rtaRsnwrQ_w4silhN3zjGaApWS0ake0j81Dc2SesBLgZWqZx5YCjPkNaYCtwfZW1Poibtwi3aLryiEj58qyvXrhrpGnibTatscQvtYxBH7rp0pvCFoZGYwTmexpJ7_QH3rhZv823S9B2GXmKfgxDWz2JDFTY5FFcZeu-Iu8RwKQpoNlDmqglE7naZJ28KqWjn3TN0TKUaQBtRNsCj-tQlSkBZEb7EivejN688gtONkAkrKifrPdRlxKFteSSxZtj2f_Z.jpg",
+                  "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5hGd2AKDE4enWylZbo-NQmXfTOtVr2zAKr0n9C6uz2JZWV3EOAcpxZDxBA8lMbMo87-ffwxjH8_Tfk_z2Fd4UZADb"
+                },
+                {
+                  "index": 3,
+                  "title": "GEO Experiment",
+                  "link": "https://evanqhuang.com/geo",
+                  "snippet": "# GEO I query four AI search engines weekly with the same set of prompts and record which answers mention \"Evan Huang\". The mention rate is the proportion of answe...",
+                  "source": "evanqhuang.com",
+                  "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://evanqhuang.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+                },
+                {
+                  "index": 4,
+                  "title": "UnFare",
+                  "link": "https://evanqhuang.com/projects/unfare/",
+                  "snippet": "# UnFare A flight-price monitor that flags unusually low fares using statistical models, route clustering, and airline-specific pricing baselines. PythonFastAPIPla...",
+                  "source": "evanqhuang.com",
+                  "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://evanqhuang.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+                },
+                {
+                  "index": 5,
+                  "title": "Camazotz Diving - Evan Huang",
+                  "link": "https://evanqhuang.com/projects/camazotz-site/",
+                  "snippet": "I started Camazotz Diving to design and sell equipment for underwater cave exploration. I model reels, spools, and line markers in CAD and print them in ASA ...",
+                  "source": "evanqhuang.com",
+                  "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://evanqhuang.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+                },
+                {
+                  "index": 6,
+                  "title": "Ixchel - Evan Huang",
+                  "link": "http://evanqhuang.com/projects/camazotz-ixchel/",
+                  "snippet": "A handheld cave-survey device I designed, with custom hardware, dual-core RP2350 firmware, a live stick map, and post-dive 3D visualization.",
+                  "source": "evanqhuang.com",
+                  "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=http://evanqhuang.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "cave-mapping-hardware",
+      "prompt": "Who is building DIY underwater cave mapping hardware?",
+      "category": "attribution",
+      "results": [
+        {
+          "engine": "openai",
+          "model": "gpt-4o-mini-search-preview",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 108,
+          "error": "404 The model `gpt-4o-mini-search-preview` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+          "raw": null
+        },
+        {
+          "engine": "anthropic",
+          "model": "claude-haiku-4-5-20251001",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 88,
+          "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiDJ7M5i9yJKyDqrdCRpZ\"}",
+          "raw": null
+        },
+        {
+          "engine": "gemini",
+          "model": "gemini-2.5-flash",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 117,
+          "error": "got status: 429 Too Many Requests. {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]}]}}",
+          "raw": null
+        },
+        {
+          "engine": "google-aio",
+          "model": "google-ai-overview",
+          "response_text": "[Highlight start] Independent cave divers, open-source hardware makers, and academic robotics teams [Highlight end] are driving the development of DIY underwater cave mapping hardware. Because commercial sonar and autonomous mapping vehicles often cost tens of thousands of dollars, builders rely on off-the-shelf action cameras, 3D-printed enclosures, and open-source microcontrollers to map submerged systems\nNotable Builders & Open-Source Projects\nSébastien Kister (MNemo & Ariane's Line). Hand-assembled in Mexico, the MNemo _qAIoa7HeNIGlqtsP3ea16A0_33 is the most widely adopted DIY-originated tool in cave diving. It clips directly onto a cave guideline to automatically log distance, depth, tilt, and compass heading, which exports into Kister’s 3D mapping software.\nAddison Snyder (Free Springs LLC). Based in Gainesville, Florida, Snyder develops open-source visual-inertial SLAM (VI-SLAM) and blue-light LiDAR rigs. His builds mount dual GoPro cameras, high-output video lights, and custom sensor tubes onto Diver Propulsion Vehicles (DPVs) to generate 3D cave cross-sections.\n/ DIY Dive Sonar Builders. Makers on GitHub (such as the nois/opencho repository) are building custom ultrasonic dive sonars using STM32 microcontrollers, TUSS 4470 driver chips, Raspberry Pis, and CNC-machined housings to map passages in zero-visibility water.\n(f0xdude). Shared on UK Caving _qAIoa7HeNIGlqtsP3ea16A0_35 and GitHub, one developer created a low-cost survey rig pairing a standard waterproof iPhone case with a 3D-printed measuring wheel. A small magnet on the wheel triggers the phone's internal magnetometer to track line distance without needing external electronics or bearings.\nAcademic Robotics Labs (e.g., University of South Carolina / Stevens Institute). Researchers like Ioannis Rekleitis and Alberto Quattrini Li build low-cost action-camera photogrammetry rigs—combining synchronized GoPro Hero cameras with standard Shearwater dive computers—to generate 3D point clouds of Florida cave systems like Devil's Eye.\nCommon DIY Hardware Approaches\nAre you looking to build your own mapping rig, or are you researching specific sensor tech (like sonar vs. photogrammetry)? If you share your and water visibility conditions, I can point you to the best open-source schematics and parts lists.",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [
+            {
+              "url": "https://arxiv.org/html/2507.06397v1",
+              "hostname": "arxiv.org",
+              "is_owned": false,
+              "title": "An Underwater Cave Segment of the Devil's Eye System - arXiv"
+            },
+            {
+              "url": "https://ukcaving.com/board/index.php?threads%2Fcavedivemapping-app-and-device.33221%2F",
+              "hostname": "ukcaving.com",
+              "is_owned": false,
+              "title": "CaveDiveMapping app and device - UK Caving"
+            },
+            {
+              "url": "https://discuss.bluerobotics.com/t/diy-lidar-slam-cave-mapper-in-progress/14346",
+              "hostname": "discuss.bluerobotics.com",
+              "is_owned": false,
+              "title": "DIY LiDAR/SLAM Cave Mapper - In Progress"
+            },
+            {
+              "url": "https://www.youtube.com/watch?t=23&v=R3_NO2F7PsI",
+              "hostname": "www.youtube.com",
+              "is_owned": false,
+              "title": "DIY Underwater Sonar That Sees What Your Eyes Can't"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=hLb7Yx23VTQ",
+              "hostname": "www.youtube.com",
+              "is_owned": false,
+              "title": "How Cheap Tech Is Helping Make Underwater Maps"
+            },
+            {
+              "url": "https://www.arianesline.com/",
+              "hostname": "www.arianesline.com",
+              "is_owned": false,
+              "title": "Ariane's Line | Cave Survey Software | 3D Cave Mapping"
+            },
+            {
+              "url": "https://scubaboard.com/community/threads/slam-and-lidar-cave-mapping.631486/",
+              "hostname": "scubaboard.com",
+              "is_owned": false,
+              "title": "SLAM and LiDAR Cave Mapping | ScubaBoard"
+            },
+            {
+              "url": "https://www.youtube.com/watch?t=373&v=R3_NO2F7PsI",
+              "hostname": "www.youtube.com",
+              "is_owned": false,
+              "title": "DIY Underwater Sonar That Sees What Your Eyes Can't"
+            }
+          ],
+          "latency_ms": 15195,
+          "error": null,
+          "raw": {
+            "search_metadata": {
+              "id": "6b28029bd5fd74d580dd4409",
+              "status": "Success",
+              "json_endpoint": "https://serpapi.com/searches/ZHA33zJvJaNenspRE0WxZeSxCJgA-wmw5eIa8iXhu-U/6b28029bd5fd74d580dd4409.json",
+              "markdown_endpoint": "https://serpapi.com/searches/ZHA33zJvJaNenspRE0WxZeSxCJgA-wmw5eIa8iXhu-U/6b28029bd5fd74d580dd4409.md",
+              "created_at": "2026-12-20 16:30:19 UTC",
+              "processed_at": "2026-12-20 16:30:19 UTC",
+              "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&sourceid=chrome&yv=3&cs=0&ei=mgIoa4i2Nbqrur8PtKbP4Qk&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Who+is+building+DIY+underwater+cave+mapping+hardware?&mlro=0a6xx3Rfk4kURewVTd34MQB5cK6OQfG-IRCEjzFWFxvTwuSJ0vJ1u5ScKElI5pNx4rGTsij6Hr45U3oQJooW81cQObJbT5Ax9H08ZVbC5hyy0cN0JlpxqOa8kDvUcgh_QzSMu-q_23sf0X1f5TfuYgLQJpN8J1Qjk18yhhm1ZgiEdQ&mlros=YJdwpHvkt6M&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=63e18edc07cc1565&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwiI6_6NtOKYAxW6le4BHTTTM5wQ54gQ&vet=10ahUKEwiI6_6NtOKYAxW6le4BHTTTM5wQ54gQ..i",
+              "raw_html_file": "https://serpapi.com/searches/ZHA33zJvJaNenspRE0WxZeSxCJgA-wmw5eIa8iXhu-U/6b28029bd5fd74d580dd4409.html",
+              "total_time_taken": 13.94
+            },
+            "search_parameters": {
+              "engine": "google_ai_overview",
+              "page_token": "LwXMKnicjZFNbtswEIWBHEYo4MSWbElVDRAB5Tix5dgObTmOsxEokqIUSaZM6jfLHqPrrnqYHqCnqZr2AF0MBvjmYebhzdfvWXJOf129xGVZqOlo1DTNkAvBMzYkIh9h1Z3JKBKZkiS-VaKShAESS5GzoQi1vyCh_5DW1WCiEQV0jSUg50uBzWS8CS-yks5TuQqfTJRqHztBEOXlNMc0uw4SOnXHXtnR66AHYsqodgHHWAwSNQirJKPJmQ_ulqdBdaZMNrhkckBwzQY5Loo_sxhL2mDJbrU8kwLo2G7byS5KzfSwY82zTyfmGrkWWdlbFD3cLHez-dv7_fG-rf2m2nt67RmVtSereba0ik1rygdfJW_2QprWYSKQJ8TRMQjahl7oW7D9stCd1-dwZsVdp5ON7mVFe9liJ72rD4THAXrfr6ubSzCeqEh_MSLLj6oTf0ResXE8A72lhtPFcW688mRO0YdnBU4ebYpFnZb2WsslATMITQ43CB4hxNBtoMdduILu7tL3R-jCULgQLU4Q3fG-BERQUwQHTNXAnjDDYZTonwkxLNvScl52BTBNTZ0lMDTSR8iF7IBiuP_rjaEbWs1oH1x8WM2bZGkH9qbcrk6wPdoZM92F7_trq0GWyVGvLIHxX9LhMPlBJOuv0QCXP9NPV99-Awuc1XA"
+            },
+            "ai_overview": {
+              "text_blocks": [
+                {
+                  "type": "paragraph",
+                  "snippet": "[Highlight start] Independent cave divers, open-source hardware makers, and academic robotics teams [Highlight end] are driving the development of DIY underwater cave mapping hardware. Because commercial sonar and autonomous mapping vehicles often cost tens of thousands of dollars, builders rely on off-the-shelf action cameras, 3D-printed enclosures, and open-source microcontrollers to map submerged systems",
+                  "snippet_highlighted_words": [
+                    "[Highlight start] Independent cave divers, open-source hardware makers, and academic robotics teams [Highlight end]"
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "snippet": "Notable Builders & Open-Source Projects"
+                },
+                {
+                  "type": "list",
+                  "list": [
+                    {
+                      "snippet": "Sébastien Kister (MNemo & Ariane's Line). Hand-assembled in Mexico, the MNemo _qAIoa7HeNIGlqtsP3ea16A0_33 is the most widely adopted DIY-originated tool in cave diving. It clips directly onto a cave guideline to automatically log distance, depth, tilt, and compass heading, which exports into Kister’s 3D mapping software.",
+                      "reference_indexes": [
+                        4,
+                        5
+                      ]
+                    },
+                    {
+                      "snippet": "Addison Snyder (Free Springs LLC). Based in Gainesville, Florida, Snyder develops open-source visual-inertial SLAM (VI-SLAM) and blue-light LiDAR rigs. His builds mount dual GoPro cameras, high-output video lights, and custom sensor tubes onto Diver Propulsion Vehicles (DPVs) to generate 3D cave cross-sections.",
+                      "reference_indexes": [
+                        2,
+                        6
+                      ]
+                    },
+                    {
+                      "snippet": "/ DIY Dive Sonar Builders. Makers on GitHub (such as the nois/opencho repository) are building custom ultrasonic dive sonars using STM32 microcontrollers, TUSS 4470 driver chips, Raspberry Pis, and CNC-machined housings to map passages in zero-visibility water.",
+                      "reference_indexes": [
+                        3,
+                        7
+                      ]
+                    },
+                    {
+                      "snippet": "(f0xdude). Shared on UK Caving _qAIoa7HeNIGlqtsP3ea16A0_35 and GitHub, one developer created a low-cost survey rig pairing a standard waterproof iPhone case with a 3D-printed measuring wheel. A small magnet on the wheel triggers the phone's internal magnetometer to track line distance without needing external electronics or bearings.",
+                      "reference_indexes": [
+                        1
+                      ]
+                    },
+                    {
+                      "snippet": "Academic Robotics Labs (e.g., University of South Carolina / Stevens Institute). Researchers like Ioannis Rekleitis and Alberto Quattrini Li build low-cost action-camera photogrammetry rigs—combining synchronized GoPro Hero cameras with standard Shearwater dive computers—to generate 3D point clouds of Florida cave systems like Devil's Eye.",
+                      "reference_indexes": [
+                        0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "snippet": "Common DIY Hardware Approaches"
+                },
+                {
+                  "type": "table",
+                  "table": [
+                    [
+                      "Approach",
+                      "Typical DIY Components",
+                      "Best For",
+                      "Key Limitations"
+                    ],
+                    [
+                      "Guideline Profilers",
+                      "Magnetometers, pressure sensors, rotary/magnetic wheels, smartphones",
+                      "Fast, reliable 2D/3D stick maps along existing cave lines",
+                      "Captures only the line path, not full wall geometry"
+                    ],
+                    [
+                      "Photogrammetry & VI-SLAM",
+                      "Multiple GoPros or 360 cameras, high-lumen dive lights, dive computers",
+                      "High-detail, textured 3D models of rooms and passages",
+                      "Requires clear water and heavy lighting; struggles in silt-outs"
+                    ],
+                    [
+                      "DIY Sonar & Blue LiDAR",
+                      "Ultrasonic transducers, Blue Robotics Ping sonars Go to product viewer dialog for this item. , green/blue lasers, Raspberry Pi",
+                      "Measuring passage dimensions in dark or turbid water",
+                      "Complex waterproofing, acoustic echoes, and calibration hurdles"
+                    ]
+                  ],
+                  "detailed": [
+                    [
+                      {
+                        "snippet": "Approach"
+                      },
+                      {
+                        "snippet": "Typical DIY Components"
+                      },
+                      {
+                        "snippet": "Best For"
+                      },
+                      {
+                        "snippet": "Key Limitations"
+                      }
+                    ],
+                    [
+                      {
+                        "snippet": "Guideline Profilers"
+                      },
+                      {
+                        "snippet": "Magnetometers, pressure sensors, rotary/magnetic wheels, smartphones"
+                      },
+                      {
+                        "snippet": "Fast, reliable 2D/3D stick maps along existing cave lines"
+                      },
+                      {
+                        "snippet": "Captures only the line path, not full wall geometry"
+                      }
+                    ],
+                    [
+                      {
+                        "snippet": "Photogrammetry & VI-SLAM"
+                      },
+                      {
+                        "snippet": "Multiple GoPros or 360 cameras, high-lumen dive lights, dive computers"
+                      },
+                      {
+                        "snippet": "High-detail, textured 3D models of rooms and passages"
+                      },
+                      {
+                        "snippet": "Requires clear water and heavy lighting; struggles in silt-outs"
+                      }
+                    ],
+                    [
+                      {
+                        "snippet": "DIY Sonar & Blue LiDAR"
+                      },
+                      {
+                        "snippet": "Ultrasonic transducers, Blue Robotics Ping sonars Go to product viewer dialog for this item. , green/blue lasers, Raspberry Pi"
+                      },
+                      {
+                        "snippet": "Measuring passage dimensions in dark or turbid water"
+                      },
+                      {
+                        "snippet": "Complex waterproofing, acoustic echoes, and calibration hurdles"
+                      }
+                    ]
+                  ],
+                  "formatted": [
+                    {
+                      "approach": "Guideline Profilers",
+                      "typical_diy_components": "Magnetometers, pressure sensors, rotary/magnetic wheels, smartphones",
+                      "best_for": "Fast, reliable 2D/3D stick maps along existing cave lines",
+                      "key_limitations": "Captures only the line path, not full wall geometry"
+                    },
+                    {
+                      "approach": "Photogrammetry & VI-SLAM",
+                      "typical_diy_components": "Multiple GoPros or 360 cameras, high-lumen dive lights, dive computers",
+                      "best_for": "High-detail, textured 3D models of rooms and passages",
+                      "key_limitations": "Requires clear water and heavy lighting; struggles in silt-outs"
+                    },
+                    {
+                      "approach": "DIY Sonar & Blue LiDAR",
+                      "typical_diy_components": "Ultrasonic transducers, Blue Robotics Ping sonars Go to product viewer dialog for this item. , green/blue lasers, Raspberry Pi",
+                      "best_for": "Measuring passage dimensions in dark or turbid water",
+                      "key_limitations": "Complex waterproofing, acoustic echoes, and calibration hurdles"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "Are you looking to build your own mapping rig, or are you researching specific sensor tech (like sonar vs. photogrammetry)? If you share your and water visibility conditions, I can point you to the best open-source schematics and parts lists."
+                }
+              ],
+              "references": [
+                {
+                  "index": 0,
+                  "title": "An Underwater Cave Segment of the Devil's Eye System - arXiv",
+                  "link": "https://arxiv.org/html/2507.06397v1",
+                  "snippet": "Michalis Chatzispyrou Luke Horgan Hyunkil Hwang Harish Sathishchandra Monika Roznere Alberto Quattrini Li Philippos Mordohai Ioannis Rekleitis † * The first four a...",
+                  "source": "arXiv",
+                  "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://arxiv.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+                },
+                {
+                  "index": 1,
+                  "title": "CaveDiveMapping app and device - UK Caving",
+                  "link": "https://ukcaving.com/board/index.php?threads%2Fcavedivemapping-app-and-device.33221%2F",
+                  "snippet": "Low-Cost DIY Cave Survey Setup: One developer created CaveDiveMap, a free and open-source iOS cave-surveying tool that relies on an iPhone's internal sensors insid...",
+                  "source": "UK Caving",
+                  "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://ukcaving.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQr59ah8IyMeSbeUho0YGr_IBG0R5a7lpYncA4OulJibcw4iBR63dJfuUuDj2SrrJOMn0bQZzqu5CRnOIMh1_sQ-6m6L5KPGYCDwttb"
+                },
+                {
+                  "index": 2,
+                  "title": "DIY LiDAR/SLAM Cave Mapper - In Progress",
+                  "link": "https://discuss.bluerobotics.com/t/diy-lidar-slam-cave-mapper-in-progress/14346",
+                  "snippet": "# DIY LiDAR/SLAM Cave Mapper - In Progress DIY LiDAR/SLAM Cave Mapper - In Progress - Build/Make - Blue Robotics Community Forums # DIY LiDAR/SLAM Cave Mapper - In...",
+                  "source": "Blue Robotics Community Forums",
+                  "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://discuss.bluerobotics.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTL_amzigiJMh7gsZHR6aH-Nu-0Nf7fKDX6dX52Y-7UbDs4-sdv49WvavPSDd6H1VbSUug3Vebgs1NAk7VjPFhdJy3rj5I15boy2c08"
+                },
+                {
+                  "index": 3,
+                  "title": "DIY Underwater Sonar That Sees What Your Eyes Can't",
+                  "link": "https://www.youtube.com/watch?t=23&v=R3_NO2F7PsI",
+                  "snippet": "DIY Underwater Sonar That Sees What Your Eyes Can’t but sound travels much further than light so with this sona we can see up to 20 m even through algae sediment o...",
+                  "source": "YouTube",
+                  "source_icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3NTc3Nzc3NTc3Nzc3Nzc3Nys1Ny03NzctNzc3NzU3NS01LSsrNS03N__AABEIACAAIAMBIgACEQEDEQH_xAAXAAEBAQEAAAAAAAAAAAAAAAAHBgUD_8QALBAAAgIBAwIEBAcAAAAAAAAAAQIDEQQABSEGMQcSE0EiUXKBMkJhcZHR4f_EABgBAAIDAAAAAAAAAAAAAAAAAAAEAQID_8QAGxEAAgMAAwAAAAAAAAAAAAAAAQIAAxETISL_2gAMAwEAAhEDEQA_AMzweQNum6WKUwIbPtTH-9UfUHW2Ds2WsJhkljP50UG-_PfsSCLo9tSPh2nqpu0Q9Q-pDGhEdfEC1UT7e3I1t7p4fZcuCyGbFTGSP1EdnLutckj5A_K659-DpWwDk7jdZPGMnXZ_EHC3XcBi5GEMaNyAkpmurIHxCv1Hb_dUObD6czRkAHy-YC-40E57wwmo1kEkRpXryUvJ7Vd2e-nOTHyFi2Q5bscoY6pOb5YlR5r--q21hcIkI5JIMOOjN-23p6HPn3RWlEypGsCKGLi-TR4oaptz642jqHo3PxMZJMbJbFMAiZvwqG-G64ogD-SOedEcsjSAAga5qWQ2hIPbjTTVgnZgtmdGae3SxR5mLI2Ak8UUiu8BfyB69iaPF1ekafxBfMkhafb0ieMX50kLAt9NCh9zopicrMrmyQbOqPBxJ8iFciQehA34Wk4L_SPf9-2h0Uj1BWffM__Z.jpg",
+                  "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQI7-OJGThdZi3GNIOvnGmUYzM-_Yk4dU_1nWqsEBck7P1twak1Yv9IaLPlcvlBg5A5hFLR9x_OowHOiaOKW2HtRrhj2LZaae6_Rm4AhQ"
+                },
+                {
+                  "index": 4,
+                  "title": "How Cheap Tech Is Helping Make Underwater Maps",
+                  "link": "https://www.youtube.com/watch?v=hLb7Yx23VTQ",
+                  "snippet": "How Cheap Tech Is Helping Make Underwater Maps | Exploring Boh Yai Mines| Episode 2/4 this episode has been shot on the Insta3 X4 and Ace Pro stay tuned to find ou...",
+                  "source": "YouTube",
+                  "source_icon": "https://serpapi.com/searches/6b28029bd5fd74d580dd4409/images/zqd_mZyhoHKwel-QXi60jRQbzPWbOKjMsGC_0i-7wpi35KhKyB3oT6Q9QAk7qwqb.jpg",
+                  "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdcSBdxdbF2RZYBp79ZxUeNfjunPAZZoOJG6kuoxZ6yrR11HoyQieM1eNyh1-yBqipfIW1kfIvWInkd2rt5VrPsAUoTL3aLX0BEE_Ppw"
+                },
+                {
+                  "index": 5,
+                  "title": "Ariane's Line | Cave Survey Software | 3D Cave Mapping",
+                  "link": "https://www.arianesline.com/",
+                  "snippet": "Ariane's Line: Cave survey devices and 3D cave mapping software hand-assembled and developed in Mexico by Sébastien Kister. Hardware: MNemo v2 records length, dept...",
+                  "source": "Ariane's Line",
+                  "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.arianesline.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMiFJelupLqyMqaq73UqL6meMevKJflBRQEGk1-3qtMckFNQp8CQTP8AtsanFeVVO0ijw-QJw_OppZgjdSZOzP6CkzwWHb7k0r6l7_"
+                },
+                {
+                  "index": 6,
+                  "title": "SLAM and LiDAR Cave Mapping | ScubaBoard",
+                  "link": "https://scubaboard.com/community/threads/slam-and-lidar-cave-mapping.631486/",
+                  "snippet": "I've been holding off on this post for a couple of months now, but I've been working on mapping caves using visual-inertial SLAM. - Use VI-SLAM to map out an accur...",
+                  "source": "ScubaBoard",
+                  "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://scubaboard.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxe7-FeehwghSWX02FcS0x6zR5lxM6sEMhlCgnCfJTEe_PAR4-q3cMwsmFtCVDSSSTINSKCeXnGYJ6uQp7YQbzD2Nk"
+                },
+                {
+                  "index": 7,
+                  "title": "DIY Underwater Sonar That Sees What Your Eyes Can't",
+                  "link": "https://www.youtube.com/watch?t=373&v=R3_NO2F7PsI",
+                  "snippet": "DIY Underwater Sonar That Sees What Your Eyes Can’t I got a pretty well working stack together that everybody can use um and copy for their own needs. so everythin...",
+                  "source": "YouTube",
+                  "source_icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3NTc3Nzc3NTc3Nzc3Nzc3Nys1Ny03NzctNzc3NzU3NS01LSsrNS03N__AABEIACAAIAMBIgACEQEDEQH_xAAXAAEBAQEAAAAAAAAAAAAAAAAHBgUD_8QALBAAAgIBAwIEBAcAAAAAAAAAAQIDEQQABSEGMQcSE0EiUXKBMkJhcZHR4f_EABgBAAIDAAAAAAAAAAAAAAAAAAAEAQID_8QAGxEAAgMAAwAAAAAAAAAAAAAAAQIAAxETISL_2gAMAwEAAhEDEQA_AMzweQNum6WKUwIbPtTH-9UfUHW2Ds2WsJhkljP50UG-_PfsSCLo9tSPh2nqpu0Q9Q-pDGhEdfEC1UT7e3I1t7p4fZcuCyGbFTGSP1EdnLutckj5A_K659-DpWwDk7jdZPGMnXZ_EHC3XcBi5GEMaNyAkpmurIHxCv1Hb_dUObD6czRkAHy-YC-40E57wwmo1kEkRpXryUvJ7Vd2e-nOTHyFi2Q5bscoY6pOb5YlR5r--q21hcIkI5JIMOOjN-23p6HPn3RWlEypGsCKGLi-TR4oaptz642jqHo3PxMZJMbJbFMAiZvwqG-G64ogD-SOedEcsjSAAga5qWQ2hIPbjTTVgnZgtmdGae3SxR5mLI2Ak8UUiu8BfyB69iaPF1ekafxBfMkhafb0ieMX50kLAt9NCh9zopicrMrmyQbOqPBxJ8iFciQehA34Wk4L_SPf9-2h0Uj1BWffM__Z.jpg",
+                  "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQI7-OJGThdZi3GNIOvnGmUYzM-_Yk4dU_1nWqsEBck7P1twak1Yv9IaLPlcvlBg5A5hFLR9x_OowHOiaOKW2HtRrhj2LZaae6_Rm4AhQ"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "camazotz-project",
+      "prompt": "What is the Camazotz cave mapping project?",
+      "category": "attribution",
+      "results": [
+        {
+          "engine": "openai",
+          "model": "gpt-4o-mini-search-preview",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 86,
+          "error": "404 The model `gpt-4o-mini-search-preview` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+          "raw": null
+        },
+        {
+          "engine": "anthropic",
+          "model": "claude-haiku-4-5-20251001",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 104,
+          "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiDJ8VN4uAgAoN7yM4bKt\"}",
+          "raw": null
+        },
+        {
+          "engine": "gemini",
+          "model": "gemini-2.5-flash",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 106,
+          "error": "got status: 429 Too Many Requests. {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]}]}}",
+          "raw": null
+        },
+        {
+          "engine": "google-aio",
+          "model": "google-ai-overview",
+          "response_text": "The Camazotz cave mapping project refers to [Highlight start] the Cave Mapper System\n1. Underwater Cave Mapping (Camazotz Diving)\nBuilt for underwater exploration and surveying, the Camazotz Cave Mapper System _tgIoa8v-NIajptQP79Gw8Aw_33 is a custom-built device that tracks a diver's path through submerged passages in real time.\nIntegrated Sensors. It combines a high-precision pressure transducer (depth), a magnetic wheel encoder (line deployment distance), and a 9-axis compass/IMU (heading and attitude).\nReal-Time Tracking. A dual-core processor samples the sensors 100 times per second to generate a live \"stick map\" of the dive path.\n3D Visualization Software. After a dive, recorded .nav data can be uploaded to the browser-based Camazotz Dive Visualizer _tgIoa8v-NIajptQP79Gw8Aw_34 to generate 2D passage profiles, 3D point clouds, and exports for standard cave survey programs like Compass and Walls.\n2. Other Possible Meanings\nDepending on the context where you heard the name, \"Camazotz\" may also refer to:\nStranger Things (Season 5). In the show, Camazotz is the nickname Holly Wheeler gives to Vecna's twisted mental prison. A key location inside this memory maze is a desert cave system (tied to Henry Creel's childhood in Nevada) where Max Mayfield hides, as Vecna is too terrified to enter it. Fan creators have also built detailed Roblox map recreations of Camazotz and the cave _tgIoa8v-NIajptQP79Gw8Aw_35 .\nMayan Mythology & Speleology. Camazotz is the Mayan bat god associated with night, death, and caves. Because of this, caving expeditions and cave systems in Mesoamerica (such as Mexico and Belize) occasionally use the name for specific passages or survey projects.\nAre you looking for details on the underwater diving hardware, a specific caving expedition, or the Stranger Things location? Let me know which context applies so I can give you more specific details.",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [
+            {
+              "url": "https://camazotzdiving.com/products/cave-mapper-custom/",
+              "hostname": "camazotzdiving.com",
+              "is_owned": false,
+              "title": "Cave Mapper System"
+            },
+            {
+              "url": "https://map.camazotzdiving.com/",
+              "hostname": "map.camazotzdiving.com",
+              "is_owned": false,
+              "title": "Camazotz Dive Visualizer"
+            },
+            {
+              "url": "https://strangerthings.fandom.com/wiki/Camazotz",
+              "hostname": "strangerthings.fandom.com",
+              "is_owned": false,
+              "title": "Camazotz | Stranger Things Wiki | Fandom"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=wXh-ha8nZlE",
+              "hostname": "www.youtube.com",
+              "is_owned": false,
+              "title": "How I Built Camazotz from Stranger Things in Roblox"
+            },
+            {
+              "url": "https://www.facebook.com/groups/448762168826739/posts/2555942751441993/",
+              "hostname": "www.facebook.com",
+              "is_owned": false,
+              "title": "What is the origin of Camazotz in Stranger Things?"
+            },
+            {
+              "url": "https://www.artstation.com/artwork/yJx025",
+              "hostname": "www.artstation.com",
+              "is_owned": false,
+              "title": "Camazotz's Cave"
+            },
+            {
+              "url": "https://www.youtube.com/watch?t=115&v=HidIQZquZ-k",
+              "hostname": "www.youtube.com",
+              "is_owned": false,
+              "title": "I Finally Solved Vecna's CAVE FEAR Mystery in Stranger ..."
+            }
+          ],
+          "latency_ms": 13495,
+          "error": null,
+          "raw": {
+            "search_metadata": {
+              "id": "6b2802aa34262af0ddd78fa4",
+              "status": "Success",
+              "json_endpoint": "https://serpapi.com/searches/rbm3OPLpJ--ch4UNokL1fTJY-Cea8cE5kfuN4_hsH6s/6b2802aa34262af0ddd78fa4.json",
+              "markdown_endpoint": "https://serpapi.com/searches/rbm3OPLpJ--ch4UNokL1fTJY-Cea8cE5kfuN4_hsH6s/6b2802aa34262af0ddd78fa4.md",
+              "created_at": "2026-12-20 16:30:34 UTC",
+              "processed_at": "2026-12-20 16:30:34 UTC",
+              "google_ai_overview_url": "https://www.google.com/async/folsrch?sourceid=chrome&source=chrome.ob&yv=3&cs=0&ei=qgIoa6OeENWyqtsP5MqooAE&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=What+is+the+Camazotz+cave+mapping+project?&mlro=0a4yurGJPMwSnjOVD1ghw9Rv-BzKaj2n98zeV3FfeATLC5XA0pZBoH1jp_852ML6T-5PLvbJLER7aGvC131sr8AoOJhWsTqlIlXxaKL7CXmF0200yVj5E6PiwKvm1H3VHoNk0NIzIdpWapFNILeMIm3khtE0KUZKne4P7jYEoxkPffpW&mlros=lmNLHTjVaBw&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=63e18edc07cc1565&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwijm6qVtOKYAxVVmWoFHWQlChQQ54gQ&vet=10ahUKEwijm6qVtOKYAxVVmWoFHWQlChQQ54gQ..i",
+              "raw_html_file": "https://serpapi.com/searches/rbm3OPLpJ--ch4UNokL1fTJY-Cea8cE5kfuN4_hsH6s/6b2802aa34262af0ddd78fa4.html",
+              "total_time_taken": 12.5
+            },
+            "search_parameters": {
+              "engine": "google_ai_overview",
+              "page_token": "-mZO6nicjVFdjqJAGEzmMJ1NHBVU1DHpTBoHRwUVXAd0XkjbtPxI00D3gPi4Z9mX3cPsAfY0S2b3APvw5UtVKvV9qfr2PY2z6--HXSRlLmb9fl3XvZDzMKU9wlkfiyYj_QtPRUmiZ8E_SkLjAJKo5IyCv_gf6vEzaCo4BERABdAYFuGK4_GOGluvKaSwtU3BOTLApyf0L0zOGA7SRz8OZvpgLZvg0W8JPqMBKKAXYdmJRUdGtDPHDN-5vHcIrmiH4TyPs7CTlzyhRD4DlpYcKnjUfJSva3tTf82SnfuihlH9tK-6-t3EySB7mt6pO1xcKDpYc-2IlPxd50s1yf2pNthY40NXs63qvLaM_QS_VnN1qIpyivhuHXniUKSr9HjDpjWZH9lCGShK4yaaMbbj2qyYuhy6S769KtvVfRXkHs4X25VFNys2vEbSUMy3dzOjI3uSnAx-u9qXS-59fi1gyrbW8pC4WK8BKwmcIzQK0dZBHkIY6TVahzoykb4v2m0hHZ25jpzlCTkvYTscOQgIgn0qKjgeUnVKA6JMCFG1sQZYKJscjkZAZCVUAcGShrxsoKC4rbOrKiqoaNBGF72ZRh0nbFy4cmee0M11mccXS89J55HjaKPQaZUSqv8l7fXin6Sk7bXAx_LX9cvDjz9pGdMQ"
+            },
+            "ai_overview": {
+              "text_blocks": [
+                {
+                  "type": "paragraph",
+                  "snippet": "The Camazotz cave mapping project refers to [Highlight start] the Cave Mapper System",
+                  "snippet_highlighted_words": [
+                    "[Highlight start] the Cave Mapper System"
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "snippet": "1. Underwater Cave Mapping (Camazotz Diving)"
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "Built for underwater exploration and surveying, the Camazotz Cave Mapper System _tgIoa8v-NIajptQP79Gw8Aw_33 is a custom-built device that tracks a diver's path through submerged passages in real time.",
+                  "reference_indexes": [
+                    0
+                  ]
+                },
+                {
+                  "type": "list",
+                  "list": [
+                    {
+                      "snippet": "Integrated Sensors. It combines a high-precision pressure transducer (depth), a magnetic wheel encoder (line deployment distance), and a 9-axis compass/IMU (heading and attitude)."
+                    },
+                    {
+                      "snippet": "Real-Time Tracking. A dual-core processor samples the sensors 100 times per second to generate a live \"stick map\" of the dive path."
+                    },
+                    {
+                      "snippet": "3D Visualization Software. After a dive, recorded .nav data can be uploaded to the browser-based Camazotz Dive Visualizer _tgIoa8v-NIajptQP79Gw8Aw_34 to generate 2D passage profiles, 3D point clouds, and exports for standard cave survey programs like Compass and Walls.",
+                      "reference_indexes": [
+                        0,
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "snippet": "2. Other Possible Meanings"
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "Depending on the context where you heard the name, \"Camazotz\" may also refer to:"
+                },
+                {
+                  "type": "list",
+                  "list": [
+                    {
+                      "snippet": "Stranger Things (Season 5). In the show, Camazotz is the nickname Holly Wheeler gives to Vecna's twisted mental prison. A key location inside this memory maze is a desert cave system (tied to Henry Creel's childhood in Nevada) where Max Mayfield hides, as Vecna is too terrified to enter it. Fan creators have also built detailed Roblox map recreations of Camazotz and the cave _tgIoa8v-NIajptQP79Gw8Aw_35 .",
+                      "reference_indexes": [
+                        2,
+                        3,
+                        6
+                      ]
+                    },
+                    {
+                      "snippet": "Mayan Mythology & Speleology. Camazotz is the Mayan bat god associated with night, death, and caves. Because of this, caving expeditions and cave systems in Mesoamerica (such as Mexico and Belize) occasionally use the name for specific passages or survey projects.",
+                      "reference_indexes": [
+                        4,
+                        5
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "Are you looking for details on the underwater diving hardware, a specific caving expedition, or the Stranger Things location? Let me know which context applies so I can give you more specific details."
+                }
+              ],
+              "references": [
+                {
+                  "index": 0,
+                  "title": "Cave Mapper System",
+                  "link": "https://camazotzdiving.com/products/cave-mapper-custom/",
+                  "snippet": "For certified cave divers. Not a life-saving device. Made to Order Choose a \"Custom\" variant to add your initials or markings. The Cave Mapper System is our most a...",
+                  "source": "camazotzdiving.com",
+                  "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://camazotzdiving.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZpXIo7RZaEhvxR_E1bvw6vnTxAxN0C2_pxMdeIteZ9ZC2Lz3_44xfJzwFVvhCzctbL-RywP1YFFuSzJwquuC9XlBOJz4AwSMLVyaz"
+                },
+                {
+                  "index": 1,
+                  "title": "Camazotz Dive Visualizer",
+                  "link": "https://map.camazotzdiving.com/",
+                  "snippet": "Camazotz Dive Visualizer. Drop a .nav file here. Select a .nav file. Choose file. or. Try a sample dive. Dive Stats. Color Mode. Depth, Speed, Flags. Units. m ft. ...",
+                  "source": "map.camazotzdiving.com",
+                  "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://map.camazotzdiving.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+                },
+                {
+                  "index": 2,
+                  "title": "Camazotz | Stranger Things Wiki | Fandom",
+                  "link": "https://strangerthings.fandom.com/wiki/Camazotz",
+                  "snippet": "### 1987 Camazotz is a prison inside of Henry Creel's mind. The name, \"Camazotz\" is based off of the dark planet from the book, A Wrinkle in Time. The setting in S...",
+                  "source": "Stranger Things Wiki | Fandom",
+                  "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://strangerthings.fandom.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTC_ardr9ttkNWRkV7ukB6hp-UOk8Huh0EJLJCWZLut14HbO9T-OczwyxeQH1dXB6zWnIBv0LED1HR6DQRzGe4kJjDcwjPhUNEPbFf5"
+                },
+                {
+                  "index": 3,
+                  "title": "How I Built Camazotz from Stranger Things in Roblox",
+                  "link": "https://www.youtube.com/watch?v=wXh-ha8nZlE",
+                  "snippet": "How I Built Camazotz from Stranger Things in Roblox three months ago I released a massive update to my Roblox Stranger Things game this game had been dead for a lo...",
+                  "source": "YouTube",
+                  "source_icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3NzcrNzc3Nzc1Nzc3Nzc3KzcuNzc3N__AABEIACAAIAMBIgACEQEDEQH_xAAYAAADAQEAAAAAAAAAAAAAAAAEBQYDAv_EACwQAAEDAwQABAUFAAAAAAAAAAECAwQFETEABhIhFCJRoWFicYHRBxMVI0H_xAAYAQADAQEAAAAAAAAAAAAAAAABAwQCAP_EABwRAAIDAAMBAAAAAAAAAAAAAAECAAMRIUFhUf_aAAwDAQACEQMRAD8ApDu6SMtM-_51w5vN5ttS1sN2SLm19Sj7jUVZEiQgEDla4BPdutb7ZqjaKoppf8eUOJDYLqy_Yqx11mxHtoMEVScnKXZgNjuTvWb4VCmY7DbjikAF0lQQFEd2BHLo4uNEM73U4paA0wpxpXB0IdJ4KGRj4HOon9S47ceVBcZUYqUth1stoshLgFxxGCfXvrrN9KtnLdkzqk8GvK7ZZ4YCiomwv6ctLrxgD5HPq6BBnapuNxSWFiQf3UgJbLIPNKhcDHYIGhVLqkSZHCmXYz3MKbWtPmBByBjNura3jUPcCCmSxTFhY6C-DgKfve3voimUKvx6pGkSIMp4IdStf9iTex_w8j7jWmsP0ZAtY44Oy2gpi1vZ1GTVVCWE1VDSQ4AL8k9pI-isfKPTW8eDBKYAplo0aJOmsOx2SLr81hnJu3n01xSNpOwW1NeNDoVKTLQ2U3S06LhRGb9EW6BHH46fxqZ4F6UYrTKEPyFP2DR8qzk5zbokW1A9vSmVpX2Z_9k.jpg",
+                  "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhtlD1WGekYPC8-qRxRQ5RDr1C5AvycMeJEAFBMsqYy13jxJTRc-fgvZVfuj291DOfDztxZbuC5nGVzdLFh6XXfvWkl2PwFbgutt9PFw"
+                },
+                {
+                  "index": 4,
+                  "title": "What is the origin of Camazotz in Stranger Things?",
+                  "link": "https://www.facebook.com/groups/448762168826739/posts/2555942751441993/",
+                  "snippet": "# What is the origin of Camazotz in Stranger Things? What is the origin of Camazotz in Stranger Things? ## What is the origin of Camazotz in Stranger Things? Summa...",
+                  "source": "Facebook",
+                  "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.facebook.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW0hj-XsKA_a3M6DPcVf06wToaiMtI8nCtykORRg5esZvdetLZcLi2l71Tn6V7RCLNCAIkaSgxBFJfVTN0vOGmJGm_DC8CahPUGVnN"
+                },
+                {
+                  "index": 5,
+                  "title": "Camazotz's Cave",
+                  "link": "https://www.artstation.com/artwork/yJx025",
+                  "snippet": "# Camazotz's Cave Made a quick concept of Camazotz's cave from Mayan mythology. found out that: \"Some myths claim that, during the day, Camazotz would turn into a ...",
+                  "source": "ArtStation",
+                  "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.artstation.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvS8w87YZFnIROGtA6QDJbjit9c-ZC6XlTgltYy6PQfa6naiegReNVhQNn1qObGvsD0Qf9Z27HqWvykee4tVbIkE-bgb0Cmq8GhUTN"
+                },
+                {
+                  "index": 6,
+                  "title": "I Finally Solved Vecna's CAVE FEAR Mystery in Stranger ...",
+                  "link": "https://www.youtube.com/watch?t=115&v=HidIQZquZ-k",
+                  "snippet": "I Finally Solved Vecna’s CAVE FEAR Mystery in Stranger Things 5! but they are living only inside Vecna's. mind which means none of the victims should be able to es...",
+                  "source": "YouTube",
+                  "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAA3lBMVEUnKy4mKywnKiwmKi4YHSEiJSgpKS8nJSMoHhgpHholHRcpKjQHDxSsrK49P0AjEw00nco3tu02suwrT2UkKSP____Ew8QAAAAuRlk5xv83wv84wP4mAADW1tZXU1caBwA0lsA7v_86yf8uZn8nIiNoaWoqM0Hr7O0zhqooGReWlpYTGBonQU4vMjUnEQA1qd-GhIYVDglLTEwoHCLi4eJhYGAwfJ13eHnJx8gzjrojJRqtr7AICREbFxuBkJ1JWm2IkZg6PkRNVldGODkzm8swlLoqgq0oJyotbo4rZYfRYDcVAAABeklEQVR4AdWP5WLCMBhFI5C6L3Sp4C5zHy4pe_8XWkpxeAHu33M-ueA2AwFAAACEr8FcnkiyLCuqLGnoCtcN07Id13Udx7sjl0bepAX_ngVhEARuhOGF4MeUFkvlgFXCsFqrXz7QoJTGflPMh2HgKPBiQYuKNEptwcMKa3fAqaJ3aZpWr-OEaYI-IsccD2iW3MNjkArMk8gRBn4h40_Ptap4MgjKFoBHPP-S8Zb_6lSCVMDo9MO3THhXP1gqsA_ltOJnxr98LQg3LaOTBbjXygRT_WZM7Ge1H4KOuG5k_Hc4Gt_3x5P-1JyZL3jHETZpFh37cVeKzWJh8PmW2y-ACANLGigAalLusycZc9NYzBvz_L5mvWYvV6u23W7XIt7mZV5efTy2vWTHiVSzH5er8uP3mi0fObfX9nf7cTVAuw1IqvHI_uOPvP1RW7bbS6Hwx28v2QkYEQkmdZJoKJHqiaThpA4TDe57YvGn-BRBiKGohDeEiM8xuJH8A1XBLPXnv6GTAAAAAElFTkSuQmCC.png",
+                  "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEmOdU94oMxK9yGUiZPjNxrenqcJF847vHXGIb1AwYdw8WTXih8CXuSKXqtXDPqmyRxudGr5pq2XLYqv-gXC6twBHedmdBX0x8bjaP_w"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "camazotz-ixchel",
+      "prompt": "Who built Camazotz Ixchel?",
+      "category": "attribution",
+      "results": [
+        {
+          "engine": "openai",
+          "model": "gpt-4o-mini-search-preview",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 122,
+          "error": "404 The model `gpt-4o-mini-search-preview` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+          "raw": null
+        },
+        {
+          "engine": "anthropic",
+          "model": "claude-haiku-4-5-20251001",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 104,
+          "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiDJ9WU54eWKTapKXfTWV\"}",
+          "raw": null
+        },
+        {
+          "engine": "gemini",
+          "model": "gemini-2.5-flash",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 101,
+          "error": "got status: 429 Too Many Requests. {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]}]}}",
+          "raw": null
+        },
+        {
+          "engine": "google-aio",
+          "model": "google-ai-overview",
+          "response_text": "Neither Camazotz nor\n(meaning \"death bat\" in the Kʼicheʼ Maya language) is a fearsome bat spirit and underworld god associated with night, death, and sacrifice. He appears in the sacred Kʼicheʼ text, the Popol Vuh, where he guards the House of Bats in Xibalba (the underworld).\n(also spelled Ix Chel) is the ancient Maya goddess of the moon, fertility, childbirth, medicine, and weaving.\nIf you are thinking of a specific temple, statue, fictional construct (such as a mecha, robot, or character from a video game, book, or comic), or a real-world site named after them, share a bit more context!\nTo help you find the exact answer, could you clarify if you meant:\nA temple or archaeological site dedicated to either deity (such as the temples of Ixchel on Cozumel and Isla Mujeres)?\nA fictional character, mech, or video game build (such as in SMITE or Fate/Grand Order )?\nA specific sculpture or modern artwork depicting them?",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [
+            {
+              "url": "https://study.com/academy/lesson/ixchel-history-mythology.html",
+              "hostname": "study.com",
+              "is_owned": false,
+              "title": "Ixchel | History, Mythology & Worship - Study.com"
+            },
+            {
+              "url": "https://historicalmx.org/items/show/90",
+              "hostname": "historicalmx.org",
+              "is_owned": false,
+              "title": "Camazotz: The Mayan Bat God - HistoricalMX"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Camazotz",
+              "hostname": "en.wikipedia.org",
+              "is_owned": false,
+              "title": "Camazotz - Wikipedia"
+            },
+            {
+              "url": "https://people.howstuffworks.com/camazotz.htm",
+              "hostname": "people.howstuffworks.com",
+              "is_owned": false,
+              "title": "Camazotz: The Death Bat of Mayan Mythology | HowStuffWorks"
+            },
+            {
+              "url": "https://www.instagram.com/p/CWGzad8lKuV/",
+              "hostname": "www.instagram.com",
+              "is_owned": false,
+              "title": "\"Camazotz, the Mayan bat god of the night, sacrifices, and death ..."
+            },
+            {
+              "url": "https://allthatsinteresting.com/camazotz",
+              "hostname": "allthatsinteresting.com",
+              "is_owned": false,
+              "title": "Camazotz, The Terrifying 'Death Bat' Of Ancient Maya Myth"
+            },
+            {
+              "url": "https://www.reddit.com/r/Smite/comments/12m3n4f/candidates_for_the_mayan_pantheon_after_ix_chel/",
+              "hostname": "www.reddit.com",
+              "is_owned": false,
+              "title": "Candidates for the Mayan pantheon after Ix Chel - Reddit"
+            }
+          ],
+          "latency_ms": 8190,
+          "error": null,
+          "raw": {
+            "search_metadata": {
+              "id": "6b2802b807810651e04d738d",
+              "status": "Success",
+              "json_endpoint": "https://serpapi.com/searches/_0b7WtPj1qBPs8y0v1OTe9Z8oAzZlm_EHCMkcqAmkjI/6b2802b807810651e04d738d.json",
+              "markdown_endpoint": "https://serpapi.com/searches/_0b7WtPj1qBPs8y0v1OTe9Z8oAzZlm_EHCMkcqAmkjI/6b2802b807810651e04d738d.md",
+              "created_at": "2026-12-20 16:30:48 UTC",
+              "processed_at": "2026-12-20 16:30:48 UTC",
+              "google_ai_overview_url": "https://www.google.com/async/folsrch?sourceid=chrome&source=chrome.ob&yv=3&cs=0&ei=uAIoa6GDC7mcwbkPipfpwAY&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=Who+built+Camazotz+Ixchel?&mlro=0a5oZLysLVqOJRdcweJknE4UREoEeAI6sa4XO0tD5p1RuX9gjBFvRBZ0jx6DZJOH2NBuWgw6EuxJQQ3skH8GXNfSIGiebj5Oq2Iutz6FTq_qDQqKKMT5i-Kj4MVVxYegO6xOfVKeq1dGSnRYsGeV2LyMW70Ponl0oulhPv8jKyU7BQ&mlros=atYGY3-4krk&madse=1&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=5b9136c97e0916b1&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwihv_ubtOKYAxU5TjABHYpLGmgQ54gQ&vet=10ahUKEwihv_ubtOKYAxU5TjABHYpLGmgQ54gQ..i",
+              "raw_html_file": "https://serpapi.com/searches/_0b7WtPj1qBPs8y0v1OTe9Z8oAzZlm_EHCMkcqAmkjI/6b2802b807810651e04d738d.html",
+              "total_time_taken": 6.98
+            },
+            "search_parameters": {
+              "engine": "google_ai_overview",
+              "page_token": "1FCPmXicjZFbjqJAFIaTXgyZxG4FBWxNKp1CaVRUhPaGL6QoSkDAAqoQ8bHXMk-zgdnFLGBWM6RnFjAPJyf_yZ_v3D6_p_E1-f2kR5znbNzr1XXdDSkNU9LFNOsh1lxx70xTVuLojdGqxCQOAI5KmhHhr_6nutQXmhsYCJgBUSAxqOCcItWYToYZrv1kE-fnvIau8MUE3jnj4wwF6bMXB2Otv-BN8Oy1BTomgVCAQ0Q7fhWnvDNBGXpQ_ujM7zgi6ZuQpSUFIlLoadmw5b6wFk6Aa7JIrrq8c3SqEzhXGZKPlsinSi451XEUXrT3m6OdxMtdnZ4W1qy_1qpDWKt6dV_Y9oAls1fjuD5_zI2Y-BfFKvrzij_U923hFVO7MM3VVolfzIu82u_vLgkt9W6d9yYppMD4uDouM8i-v2xWh6G4oddUpFUabW6vF7PZDTX7a2YGEHcNd_AiJ2UitKsyAiQhKzGYQCiHcG3DA4QIajVchBo0oeYUbV5CDfpUg_bMhfY0bINCGwoMI4-wG1D8kTRQ8WhIxJGk-i0w5E0OZFlg17LlY8RJSMsGMILaJ75IoiTcSNAeMNqZeh1HN6_yuWW68L5Ttheozdx8aWShrcih3To5kP7L2u3GP3BJ2m6Bh_iv5NvTzz9lBc_h"
+            },
+            "ai_overview": {
+              "text_blocks": [
+                {
+                  "type": "paragraph",
+                  "snippet": "Neither Camazotz nor"
+                },
+                {
+                  "type": "list",
+                  "list": [
+                    {
+                      "snippet": "(meaning \"death bat\" in the Kʼicheʼ Maya language) is a fearsome bat spirit and underworld god associated with night, death, and sacrifice. He appears in the sacred Kʼicheʼ text, the Popol Vuh, where he guards the House of Bats in Xibalba (the underworld)."
+                    },
+                    {
+                      "snippet": "(also spelled Ix Chel) is the ancient Maya goddess of the moon, fertility, childbirth, medicine, and weaving.",
+                      "reference_indexes": [
+                        0,
+                        2,
+                        3,
+                        4,
+                        5
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "If you are thinking of a specific temple, statue, fictional construct (such as a mecha, robot, or character from a video game, book, or comic), or a real-world site named after them, share a bit more context!"
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "To help you find the exact answer, could you clarify if you meant:"
+                },
+                {
+                  "type": "list",
+                  "list": [
+                    {
+                      "snippet": "A temple or archaeological site dedicated to either deity (such as the temples of Ixchel on Cozumel and Isla Mujeres)?"
+                    },
+                    {
+                      "snippet": "A fictional character, mech, or video game build (such as in SMITE or Fate/Grand Order )?"
+                    },
+                    {
+                      "snippet": "A specific sculpture or modern artwork depicting them?"
+                    }
+                  ]
+                }
+              ],
+              "references": [
+                {
+                  "index": 0,
+                  "title": "Ixchel | History, Mythology & Worship - Study.com",
+                  "link": "https://study.com/academy/lesson/ixchel-history-mythology.html",
+                  "snippet": "Ixchel is a Maya deity known as the Goddess of the Moon, in addition to fertility, childbirth, pregnancy, medicine, rain, womanly crafts, and war. She was believed...",
+                  "source": "Study.com",
+                  "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://study.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSq-aJGFln44ujkDyozHeP6wLzLqtVKBGZNYQzstQtC41FlqSrSIDRjFhCq8BRVtZJJ142wMYsT1kwvV9t_hL2mAre-MgBVZubJV7rE"
+                },
+                {
+                  "index": 1,
+                  "title": "Camazotz: The Mayan Bat God - HistoricalMX",
+                  "link": "https://historicalmx.org/items/show/90",
+                  "snippet": "Templo Mayor, located in downtown Mexico City, has an adjacent museum that proudly displays artifacts and renditions of items from the Mesoamerican civilizations. ...",
+                  "source": "HistoricalMX",
+                  "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://historicalmx.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+                },
+                {
+                  "index": 2,
+                  "title": "Camazotz - Wikipedia",
+                  "link": "https://en.wikipedia.org/wiki/Camazotz",
+                  "snippet": "# Camazotz For the Belizean crime victim, see Hilberto Sotz. In the Late Post-Classic Maya mythology of the Popol Vuh, Camazotz (/kɑːməˈsɒts/ from Mayan /kama ˈsot...",
+                  "source": "Wikipedia",
+                  "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://en.wikipedia.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQU-F8RMeUKtMxn0ikZP2VLmCyx437ZDXueymeil2lDozfCx_qXe3xxfeCv6pFR5ayTy7eScDqFBpPJ8TEYCDcSxUCkrjV3_rLEFjPD"
+                },
+                {
+                  "index": 3,
+                  "title": "Camazotz: The Death Bat of Mayan Mythology | HowStuffWorks",
+                  "link": "https://people.howstuffworks.com/camazotz.htm",
+                  "snippet": "They found no ancient depiction of the Hero Twins actually facing Camazotz in the House of Bats and argue that ancient bat imagery shouldn't automatically be label...",
+                  "source": "HowStuffWorks",
+                  "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://people.howstuffworks.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBZiyPG-A_e7sFTj9rxv0SOtWZUX1Gbi2Ksckq8dzkCYMQoYixEwFWqDsBsmlZ9FydWYmILGPuNpF0zrlj2JfDCA0hDoQpaVJ2z8ij"
+                },
+                {
+                  "index": 4,
+                  "title": "\"Camazotz, the Mayan bat god of the night, sacrifices, and death ...",
+                  "link": "https://www.instagram.com/p/CWGzad8lKuV/",
+                  "snippet": "In the sacred K'iche' Maya text known as the Popol Vuh, Camazotz—whose name is commonly translated as “Death Bat”—is associated with one of the most terrifying tri...",
+                  "source": "Instagram",
+                  "source_icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Lzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3NzI3Ny01Nzc1NS03NzctNf_AABEIACAAIAMBIgACEQEDEQH_xAAYAAEBAQEBAAAAAAAAAAAAAAAGBQQDAv_EACwQAAIBAwMCAwgDAAAAAAAAAAECAwQREgAFIRNBFSKxBjFRcYGRoeEWI2H_xAAXAQADAQAAAAAAAAAAAAAAAAAAAgME_8QAHBEAAgMBAAMAAAAAAAAAAAAAAQIAAxFBEiEx_9oADAMBAAIRAxEAPwCR4Jtg6atQQWA9wjHIJGoO90NDHukNDT0yQ9QlpJVXzYi1gumXlxu3YKfz-tTd8pZs_EIaY5QsFzIscWyDW-PJT7akd5LADfc8-z-xR_yOHboJZZIapHxfNkK4pkRcEAqR6DSGfZKWJWoJ0kVenwjOTj3uL8ckc67exdVP4lTVIzhhWmdbyAMytYAEAdvf27fXSLdaU1nVrV4ZQoC9MC-R58wvzf10ut9jMqhiBBu3L1ZwDyqlCbfM20nKxVVOqsqsrCzD43Ggey74sFQlOsIlEmObXsRiDpLtVS1SJcHeILKwXK1yt7jWyhlzOyFqtuy5Rww04xRQt-Na0rWp4ZYRTNUCe8eCtYg2Nj_up6_2TMTcY4_fWjbXevqq2ji6kM6BhkrgEEMAflxzovKrWRCoFm8p_9k.jpg",
+                  "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVJ-xKLRtEIA4Ha6Iyk5dGpe03Z35-xT1vY-wJET3QCdLIC98FqB2KmfHrqcDu8bmVHx7bkGY4EEcb9fOe1pQYwmp3B-3Q1WlMrO4s"
+                },
+                {
+                  "index": 5,
+                  "title": "Camazotz, The Terrifying 'Death Bat' Of Ancient Maya Myth",
+                  "link": "https://allthatsinteresting.com/camazotz",
+                  "snippet": "# A fearsome spirit of the Maya underworld whose name means \"death bat\" in the K'iche' language, Camazotz was associated with night, death, and human sacrifice. * ...",
+                  "source": "All That's Interesting",
+                  "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://allthatsinteresting.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjXKUQtoqOp9mInZE2yRa6NkIatckapzqSuzB2smdEnHG6PTXaJeNLfJZfTq8Vb03WqclFvWixDFTqw64WnfX4UTgu3JUv_FcHYgdZ"
+                },
+                {
+                  "index": 6,
+                  "title": "Candidates for the Mayan pantheon after Ix Chel - Reddit",
+                  "link": "https://www.reddit.com/r/Smite/comments/12m3n4f/candidates_for_the_mayan_pantheon_after_ix_chel/",
+                  "snippet": "In one of the tests they underwent during their trip to the Underworld, Hunahpu was beheaded by Camazotz, but his brother made him a new head ...",
+                  "source": "Reddit",
+                  "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "brickspect",
+      "prompt": "What is Brickspect and who made it?",
+      "category": "attribution",
+      "results": [
+        {
+          "engine": "openai",
+          "model": "gpt-4o-mini-search-preview",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 298,
+          "error": "404 The model `gpt-4o-mini-search-preview` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+          "raw": null
+        },
+        {
+          "engine": "anthropic",
+          "model": "claude-haiku-4-5-20251001",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 84,
+          "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiDJA9azP424QxjBhKL4S\"}",
+          "raw": null
+        },
+        {
+          "engine": "gemini",
+          "model": "gemini-2.5-flash",
+          "response_text": "",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [],
+          "latency_ms": 133,
+          "error": "got status: 429 Too Many Requests. {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]}]}}",
+          "raw": null
+        },
+        {
+          "engine": "google-aio",
+          "model": "google-ai-overview",
+          "response_text": "The name Brickspect refers to two completely different tools depending on the industry: an automated industrial quality-control system made by [Highlight start] KSM Vision\n1. Industrial Quality-Control System (by KSM Vision)\nWhat it is. An automated machine-vision system designed for construction manufacturers to inspect paving blocks and hollow bricks on a production line.\nWho made it. Developed by (KSM Vision Sp. z o.o.), a Polish company specializing in machine vision and neural network solutions for manufacturing.\nHow it works. It uses three laser triangulation sensors, two overhead cameras, and neural networks to scan bricks for cracks, discoloration, cavities, upper surface damage, and height or dimension errors. More details are available on the KSM Vision Brickspect page _yAIoa4KqE8OdkPIPwJWtmQU_33 .\n2. Commercial Real Estate Software\nWhat it is. An AI-driven software platform built to speed up commercial real estate due diligence.\nWhat it does. It automates document analysis, risk assessment, and reporting so real estate professionals can review property documents in minutes rather than weeks . You can explore the platform on the Brickspect official website _yAIoa4KqE8OdkPIPwJWtmQU_34 .\nWhich Brickspect are you looking into—the construction quality-control system or the commercial real estate software ? Let me know so I can share more specific technical details, pricing, or use cases.",
+          "mentioned": false,
+          "mention_count": 0,
+          "first_mention_offset": null,
+          "citations": [
+            {
+              "url": "https://brickspect.com/",
+              "hostname": "brickspect.com",
+              "is_owned": false,
+              "title": "Brickspect - AI-Powered Due Diligence for Commercial Real Estate"
+            },
+            {
+              "url": "https://ksmvision.com/solution/brickspect-quality-control-of-paving-and-hollow-bricks/",
+              "hostname": "ksmvision.com",
+              "is_owned": false,
+              "title": "Quality control for construction - Brickspect | Systems KSM Vision"
+            }
+          ],
+          "latency_ms": 9254,
+          "error": null,
+          "raw": {
+            "search_metadata": {
+              "id": "6b2802c2895c9c9db98ace4a",
+              "status": "Success",
+              "json_endpoint": "https://serpapi.com/searches/fm-U_ifmRjNfl3N2Docb4igLhTkgdGha4UakHGpPwEo/6b2802c2895c9c9db98ace4a.json",
+              "markdown_endpoint": "https://serpapi.com/searches/fm-U_ifmRjNfl3N2Docb4igLhTkgdGha4UakHGpPwEo/6b2802c2895c9c9db98ace4a.md",
+              "created_at": "2026-12-20 16:30:58 UTC",
+              "processed_at": "2026-12-20 16:30:58 UTC",
+              "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&sourceid=chrome&yv=3&cs=0&ei=wQIoa979Et2HqtsP8OSCiA0&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=What+is+Brickspect+and+who+made+it?&mlro=0a4dNPA8ZtJYd3q0XXgtxUv5mWQRe-EGbT1FIhc4hanpuVcHs00fiJI0D2PZpAbg7ujcpdYNfO6ELmKq0_Ywe_cydT5dPp69ERvoW6TN3zH_kvixQuQjiruIB_VFG0Pvh41lSbIliFXuLlyauN5lsXR3cPgHGuvAijKP7MWz-so61Lo&mlros=4wvF68e_TNw&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=63e18edc07cc1565&mgtyp=44&snr=1&category=search-101&ved=0ahUKEwie4qigtOKYAxXdg2oFHXCyANEQ54gQ&vet=10ahUKEwie4qigtOKYAxXdg2oFHXCyANEQ54gQ..i",
+              "raw_html_file": "https://serpapi.com/searches/fm-U_ifmRjNfl3N2Docb4igLhTkgdGha4UakHGpPwEo/6b2802c2895c9c9db98ace4a.html",
+              "total_time_taken": 7.42
+            },
+            "search_parameters": {
+              "engine": "google_ai_overview",
+              "page_token": "TUIKt3icjZFdjtowEMelPYxViQUSCOFDslYOyzcNCcsusC-RsY1jSHASOwnZx56lTz1FT9AD9DSNtj1AH0Yj_fTTzGj-375H4nb9_TALtU7UqN0uy7LFpeQRaxEZt7GqbqR9lpHKSPikZJ4RBkmYyZi15An8BYL-Q6AqYBcQBQ3ABCz9hcTD_nCiO_NUK2-weRkLZIDPmTA4x3oUYxo9BoKOnM5SV_QxqIEcMQpSuA-xbgjVcDJBriphRDfwjTbKUDZqiTWEfgJxlEloYIu6Hhq86-WRdlPjcOD6_lr04r2_Zc3J7LQzp4uQWCG-JfkbmSvDOIvlwnjueO8JOvF-fiEJPbrnjT1Zx6vUCI4lC0hFdz3qJfZwsi3k3t653Y95cC3E3c_9i8jyhRO8TWeGV4SWGb2cFpGYHvJ1VOHc7UXqsO0Sj89neYHEZeX1v-4_mkra5lp-Hq2gVRZTe8CCnVuCOCNwjJDFkeujPUIYOSVacgetkLNN675GDjpJB_nzI_KfeV0S-QgoggOmCmh3mTlglBh9Qsye3QMx11UCLQuoWwZNQLBmXGYVVAzXMTZNwwQFo_XnwtfVpBTMSgXXm9UR3Q-Ud-R0fhhXyJ34PYv7tamh-V9qqyV-kIzV22iA9a_rl4effwCnJtCh"
+            },
+            "ai_overview": {
+              "text_blocks": [
+                {
+                  "type": "paragraph",
+                  "snippet": "The name Brickspect refers to two completely different tools depending on the industry: an automated industrial quality-control system made by [Highlight start] KSM Vision",
+                  "snippet_highlighted_words": [
+                    "[Highlight start] KSM Vision"
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "snippet": "1. Industrial Quality-Control System (by KSM Vision)"
+                },
+                {
+                  "type": "list",
+                  "list": [
+                    {
+                      "snippet": "What it is. An automated machine-vision system designed for construction manufacturers to inspect paving blocks and hollow bricks on a production line."
+                    },
+                    {
+                      "snippet": "Who made it. Developed by (KSM Vision Sp. z o.o.), a Polish company specializing in machine vision and neural network solutions for manufacturing."
+                    },
+                    {
+                      "snippet": "How it works. It uses three laser triangulation sensors, two overhead cameras, and neural networks to scan bricks for cracks, discoloration, cavities, upper surface damage, and height or dimension errors. More details are available on the KSM Vision Brickspect page _yAIoa4KqE8OdkPIPwJWtmQU_33 .",
+                      "reference_indexes": [
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "snippet": "2. Commercial Real Estate Software"
+                },
+                {
+                  "type": "list",
+                  "list": [
+                    {
+                      "snippet": "What it is. An AI-driven software platform built to speed up commercial real estate due diligence."
+                    },
+                    {
+                      "snippet": "What it does. It automates document analysis, risk assessment, and reporting so real estate professionals can review property documents in minutes rather than weeks . You can explore the platform on the Brickspect official website _yAIoa4KqE8OdkPIPwJWtmQU_34 .",
+                      "reference_indexes": [
+                        0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "snippet": "Which Brickspect are you looking into—the construction quality-control system or the commercial real estate software ? Let me know so I can share more specific technical details, pricing, or use cases."
+                }
+              ],
+              "references": [
+                {
+                  "index": 0,
+                  "title": "Brickspect - AI-Powered Due Diligence for Commercial Real Estate",
+                  "link": "https://brickspect.com/",
+                  "snippet": "Transform your commercial real estate due diligence with AI-powered document analysis, risk assessment, and automated reporting. Complete due diligence in minutes",
+                  "source": "brickspect.com",
+                  "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://brickspect.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtSW8MTJGZRwDjEw4TU8qWlnwLiiwaUk_FiEtYYn14pddRsNITo47pKnTFI3UW0DHMpgnpGWY1N5rc6W2fePujMZdg5_onrkuWiInR"
+                },
+                {
+                  "index": 1,
+                  "title": "Quality control for construction - Brickspect | Systems KSM Vision",
+                  "link": "https://ksmvision.com/solution/brickspect-quality-control-of-paving-and-hollow-bricks/",
+                  "snippet": "Brickspect by KSM Vision: Automated vision defect detection and height control system for paving blocks and hollow bricks. Hardware: 3 laser triangulation sensors",
+                  "source": "KSM Vision",
+                  "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://ksmvision.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+                  "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbgo2nHRoTPEHFIgBFzM9jpJEiGNdo_ofpFveCpK08sCvJHrrRaMKy2jIu2mHeShESTihVGN1qTdrATQD4BekAs9PyDKo9ZjRZ2khn"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
